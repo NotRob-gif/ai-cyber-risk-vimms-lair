@@ -1,0 +1,6 @@
+{
+  "main_seed": 2026,
+  "runs": 30,
+  "reader_cutoff_main_run": 0.5816,
+  "runs_where_reader_had_higher_f1_than_rules": 28
+}

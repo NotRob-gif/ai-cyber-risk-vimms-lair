@@ -1,0 +1,9 @@
+attacker,group,detector,caught,records,recall
+Same file every time,All swapped files,Nine rules,3504,3628,0.9658
+Same file every time,Swapped files hidden in a real zip,Nine rules,326,364,0.8956
+Same file every time,All swapped files,Nine rules plus same file,3617,3628,0.997
+Same file every time,Swapped files hidden in a real zip,Nine rules plus same file,362,364,0.9945
+Each copy slightly different,All swapped files,Nine rules,3504,3628,0.9658
+Each copy slightly different,Swapped files hidden in a real zip,Nine rules,326,364,0.8956
+Each copy slightly different,All swapped files,Nine rules plus same file,3504,3628,0.9658
+Each copy slightly different,Swapped files hidden in a real zip,Nine rules plus same file,326,364,0.8956

@@ -1,0 +1,9 @@
+training,detector,precision_mean,recall_mean,f1_mean,false_positives_mean,false_negatives_mean,precision_low,recall_low,f1_low,false_positives_low,false_negatives_low,precision_high,recall_high,f1_high,false_positives_high,false_negatives_high
+Approved edits only,Ticket check,0.3285,0.9722,0.4908,191.4667,2.6667,0.3011,0.9346,0.4585,167.625,0.0,0.3611,1.0,0.5287,212.825,6.275
+Approved edits only,Page rules,0.7222,0.625,0.6696,23.3333,36.0,0.6589,0.625,0.6414,14.0,36.0,0.8108,0.625,0.7059,31.1,36.0
+Approved edits only,Page reader,0.753,0.8184,0.778,24.4667,17.4333,0.5508,0.3995,0.452,10.45,12.0,0.8894,0.875,0.8821,41.2,57.65
+Approved edits only,Page rules or reader,0.6377,0.8632,0.7319,47.8,13.1333,0.5722,0.7383,0.6708,29.35,12.0,0.7415,0.875,0.8026,62.825,25.125
+10 tampered pages slipped in,Ticket check,0.3285,0.9722,0.4908,191.4667,2.6667,0.3011,0.9346,0.4585,167.625,0.0,0.3611,1.0,0.5287,212.825,6.275
+10 tampered pages slipped in,Page rules,0.7222,0.625,0.6696,23.3333,36.0,0.6589,0.625,0.6414,14.0,36.0,0.8108,0.625,0.7059,31.1,36.0
+10 tampered pages slipped in,Page reader,0.674,0.5799,0.6161,26.4,40.3333,0.4862,0.2977,0.3773,13.9,15.175,0.7924,0.8419,0.7687,42.2,67.425
+10 tampered pages slipped in,Page rules or reader,0.6154,0.8208,0.7019,49.7333,17.2,0.5339,0.7156,0.6237,33.725,12.0,0.6958,0.875,0.7752,66.55,27.3
