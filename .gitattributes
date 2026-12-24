@@ -1,0 +1,7 @@
+# Keep line endings identical on every system, so rebuilt files match the committed ones
+* text=auto
+*.csv text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.png binary

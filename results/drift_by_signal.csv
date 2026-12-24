@@ -1,0 +1,14 @@
+signal,ordinary_month,holiday_month
+Admin or service account,0.0022,0.048
+File contents changed,0.0,0.0415
+Download link changed,0.0001,0.0391
+Changes by this account in the last hour,0.0022,0.0378
+Downloads compared with a typical hour,0.0023,0.034
+Login from a new location,0.0031,0.0264
+File size change,0.0018,0.0173
+Change without a ticket,0.0048,0.0149
+Program where none belongs,0.0085,0.0117
+Days since the account was last used,0.0033,0.0109
+Failed logins in 24 hours,0.0052,0.0069
+Link to an unapproved host,0.0003,0.0012
+Change between midnight and 6 AM,0.0005,0.0

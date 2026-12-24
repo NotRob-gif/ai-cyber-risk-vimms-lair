@@ -1,0 +1,24 @@
+time_utc,precision,side,event,status,source_ids
+2026-10-23 00:00,day,Attacker,A server later used to control the malware is already online.,Confirmed,S01
+2026-12-20 20:38,minute,Attacker,"First recorded break-in of the campaign, at a different company.",Reported,S01
+2026-12-21 13:56,minute,Attacker,"Malware is served from the first download site, MyRealGames.",Reported,S01
+2026-12-21 19:19,minute,Attacker,The attacker gains database administrator rights at Vimm's Lair through SQL injection.,Reported,S01;S06
+2026-12-21 20:15,minute,Attacker,59 game archives are replaced. Visitors start receiving malware.,Reported,S01;S06
+2026-12-21 20:38,minute,Attacker,Web shells are placed on two download servers. The second is in place by 20:54.,Reported,S01
+2026-12-21 21:00,about,Public,Users complain about an unexpected .exe on the message board.,Reported,S10
+2026-12-21 22:30,minute,Owner,The owner posts that he removed the bad download code and turned off ROM uploads.,Confirmed,S02;S08
+2026-12-21 22:41,minute,Attacker,The attacker loses the download servers but still has database access.,Reported,S01
+2026-12-22 01:50,minute,Attacker,"A script is added to all 129,444 game pages.",Reported,S01;S06
+2026-12-22 02:08,minute,Attacker,"Ways back in are set up until 02:54: an admin account, two dormant accounts, a database login, restore triggers, and a watchdog.",Reported,S01
+2026-12-22 03:07,minute,Attacker,"Malware is served again, now named after the requested game with a .zip ending.",Reported,S01;S06
+2026-12-22 06:15,minute,Owner,Downloads are turned off.,Reported,S04;S10
+2026-12-22 08:51,minute,Attacker,The attacker's watchdog reports repeated failures.,Reported,S01
+2026-12-22 10:06,minute,Public,A volunteer moderator posts a warning with cleanup advice.,Confirmed,S04;S08
+2026-12-22 10:36,minute,Research,Censys finds the attacker's working files open on the internet.,Confirmed,S01
+2026-12-22 10:53,minute,Attacker,Last entry in the attacker's files.,Reported,S01
+2026-12-22 19:17,minute,Public,The moderator warns that bad download buttons are back.,Confirmed,S05;S08
+2026-12-22 21:30,minute,Public,End of the risk window the moderator later gave.,Reported,S06
+2026-12-23 02:00,minute,Research,Censys publishes its findings.,Confirmed,S01
+2026-12-23 07:57,minute,Public,The moderator widens the risk window and tells anyone who ran a file to reinstall Windows.,Confirmed,S06;S08
+2026-12-23 21:55,minute,Public,The moderator says the flaws are believed fixed.,Confirmed,S07;S08
+2026-12-24 04:14,minute,Owner,The owner posts his first full statement. Downloads stay off while hardening continues.,Confirmed,S03;S08

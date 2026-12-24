@@ -1,0 +1,30 @@
+source_id,source,kind,published,url,used_for
+S01,"Censys ARC, research post on the PentestCode campaign (Andrew Northern and Mark Ellzey)",Primary,2026-12-22,https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/,"Attack path, timeline, malware analysis"
+S02,"Vimm (site owner), post "".exe file removed""",Primary,2026-12-21,https://vimm.net/bbs/?Post=39691,First cleanup
+S03,"Vimm (site owner), post ""News: December 23, 2026""",Primary,2026-12-24,https://vimm.net/bbs/?Post=40801,Owner statement and current status
+S04,"sks316 (volunteer moderator), post ""Regarding the security incident""",Primary,2026-12-22,https://vimm.net/bbs/?Post=39757,First warning and advice
+S05,"sks316 (volunteer moderator), post ""Security incident still ongoing""",Primary,2026-12-22,https://vimm.net/bbs/?Post=39774,Return of the bad downloads
+S06,"sks316 (volunteer moderator), post ""New information regarding the security incident""",Primary,2026-12-23,https://vimm.net/bbs/?Post=40775,Widened risk window
+S07,"sks316 (volunteer moderator), post ""Additional websites breached""",Primary,2026-12-23,https://vimm.net/bbs/?Post=40784,Fixes believed complete
+S08,Vimm's Lair message board index (post titles only),Primary,2026-12-24,https://vimm.net/bbs/?Board=1,Post times and the VimmAdmin warning
+S09,"StepSecurity, detection guidance for Mops Stealer",Secondary,2026-12-08,https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines,What the malware family usually does
+S10,"Dexerto, news report",Secondary,2026-12-22,https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/,When users first complained
+S11,"The Hacker News, news report",Secondary,2026-12-23,https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html,Cross-check of the entry flaws
+P01,"CISA and FBI, Secure by Design Alert: Eliminating SQL Injection Vulnerabilities in Software",Guidance,2024-03-25,https://www.cisa.gov/news-events/alerts/2024/03/25/cisa-and-fbi-release-secure-design-alert-urge-manufacturers-eliminate-sql-injection-vulnerabilities,Preventing SQL injection
+P02,"OWASP, OS Command Injection Defense Cheat Sheet",Guidance,Living page,https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html,Preventing option injection
+P03,"OWASP, File Upload Cheat Sheet",Guidance,Living page,https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html,Handling uploads safely
+P04,"NSA and ASD, Detect and Prevent Web Shell Malware",Guidance,2020-04-21,https://media.defense.gov/2020/Jun/09/2002313081/-1/-1/0/CSI-DETECT-AND-PREVENT-WEB-SHELL-MALWARE-20200422.PDF,Finding web shells
+P05,"The Update Framework, security design principles",Guidance,Living page,https://theupdateframework.io/security/,Protecting downloads when the server is compromised
+P06,"MITRE, CWE-89 (SQL injection) and CWE-88 (argument injection)",Guidance,Living page,https://cwe.mitre.org/data/definitions/88,Naming the two entry flaws
+P07,MITRE ATT&CK Enterprise v20.2,Guidance,2026-12-23,https://attack.mitre.org/,Naming the attacker techniques
+N01,"NIST SP 800-30 Rev. 1, Guide for Conducting Risk Assessments",Standard,2012-09,https://csrc.nist.gov/pubs/sp/800/30/r1/final,Risk scoring tables G-5 and I-2
+N02,"NIST SP 800-61 Rev. 3, Incident Response Recommendations and Considerations for Cybersecurity Risk Management",Standard,2025-04-03,https://csrc.nist.gov/pubs/sp/800/61/r3/final,Structure of the response plan
+N03,NIST Cybersecurity Framework 2.0,Standard,2024-02-26,https://www.nist.gov/cyberframework,Control profile
+N04,"NIST SP 800-53 Rev. 5, Release 5.2.0",Standard,2025-08-27,https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final,Security controls
+N05,NIST AI Risk Management Framework 1.0,Standard,2023-01-26,https://www.nist.gov/itl/ai-risk-management-framework,AI governance review
+N06,NIST draft Super Intelligence Risk Management Framework 2.0 (public comment until 2027-02-08),Draft standard,2026-12-09,https://www.nist.gov/itl/si-risk-management-framework,What may replace the AI RMF
+A01,"AWS, Resources for using Scikit-learn with Amazon SageMaker AI",Vendor docs,Living page,https://docs.aws.amazon.com/sagemaker/latest/dg/sklearn.html,Supported library versions
+A02,"AWS, SageMaker Scikit-learn container source code",Vendor docs,Living page,https://github.com/aws/sagemaker-scikit-learn-container,Exact library versions
+A03,"AWS, Amazon SageMaker AI pricing",Vendor docs,Living page,https://aws.amazon.com/sagemaker/ai/pricing/,What costs money
+M01,"Liu, Ting, and Zhou, ""Isolation Forest"", IEEE ICDM 2008",Research paper,2008-12,https://doi.org/10.1109/ICDM.2008.17,How the model works
+M02,"scikit-learn, IsolationForest documentation",Software docs,Living page,https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.IsolationForest.html,Model settings

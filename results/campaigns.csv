@@ -1,0 +1,43 @@
+campaign_id,scenario,records,noticed,minutes_to_first_alert,detector
+C01-archive_swap,archive_swap,52,1,0.0,Rules
+C02-archive_swap,archive_swap,25,1,0.0,Rules
+C03-link_redirect,link_redirect,33,1,0.0,Rules
+C04-link_redirect,link_redirect,15,1,0.0,Rules
+C05-mass_injection,mass_injection,40,1,0.0,Rules
+C06-mass_injection,mass_injection,40,1,0.0,Rules
+C07-account_takeover,account_takeover,5,1,0.0,Rules
+C08-account_takeover,account_takeover,10,1,0.0,Rules
+C09-server_file_drop,server_file_drop,1,1,0.0,Rules
+C10-server_file_drop,server_file_drop,2,1,0.0,Rules
+C11-installer_swap,installer_swap,37,1,0.0,Rules
+C12-installer_swap,installer_swap,25,1,0.0,Rules
+C13-low_and_slow,low_and_slow,10,1,8765.05,Rules
+C14-low_and_slow,low_and_slow,20,1,1297.15,Rules
+C01-archive_swap,archive_swap,52,1,0.0,Isolation Forest
+C02-archive_swap,archive_swap,25,1,0.0,Isolation Forest
+C03-link_redirect,link_redirect,33,1,0.0,Isolation Forest
+C04-link_redirect,link_redirect,15,1,0.0,Isolation Forest
+C05-mass_injection,mass_injection,40,0,,Isolation Forest
+C06-mass_injection,mass_injection,40,1,0.0,Isolation Forest
+C07-account_takeover,account_takeover,5,1,0.0,Isolation Forest
+C08-account_takeover,account_takeover,10,1,0.0,Isolation Forest
+C09-server_file_drop,server_file_drop,1,0,,Isolation Forest
+C10-server_file_drop,server_file_drop,2,1,0.0,Isolation Forest
+C11-installer_swap,installer_swap,37,1,0.0,Isolation Forest
+C12-installer_swap,installer_swap,25,1,0.0,Isolation Forest
+C13-low_and_slow,low_and_slow,10,0,,Isolation Forest
+C14-low_and_slow,low_and_slow,20,1,1297.15,Isolation Forest
+C01-archive_swap,archive_swap,52,1,0.0,Either one
+C02-archive_swap,archive_swap,25,1,0.0,Either one
+C03-link_redirect,link_redirect,33,1,0.0,Either one
+C04-link_redirect,link_redirect,15,1,0.0,Either one
+C05-mass_injection,mass_injection,40,1,0.0,Either one
+C06-mass_injection,mass_injection,40,1,0.0,Either one
+C07-account_takeover,account_takeover,5,1,0.0,Either one
+C08-account_takeover,account_takeover,10,1,0.0,Either one
+C09-server_file_drop,server_file_drop,1,1,0.0,Either one
+C10-server_file_drop,server_file_drop,2,1,0.0,Either one
+C11-installer_swap,installer_swap,37,1,0.0,Either one
+C12-installer_swap,installer_swap,25,1,0.0,Either one
+C13-low_and_slow,low_and_slow,10,1,8765.05,Either one
+C14-low_and_slow,low_and_slow,20,1,1297.15,Either one

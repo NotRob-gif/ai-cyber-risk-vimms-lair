@@ -1,0 +1,42 @@
+{
+  "main_seed": 2026,
+  "alert_budget_from_validation": 0.0723,
+  "model_cutoff": 0.5574,
+  "average_precision_model": 0.4975,
+  "average_precision_rules": 0.6203,
+  "attack_share_in_test": 0.0305,
+  "records": {
+    "train": 20046,
+    "validation": 10121,
+    "test": 10315,
+    "drift": 10349
+  },
+  "attack_records": {
+    "train": 46,
+    "validation": 121,
+    "test": 315,
+    "drift": 349
+  },
+  "repeats": {
+    "runs": 30,
+    "runs_where_model_had_higher_f1": 9,
+    "f1_gap_model_minus_rules": {
+      "average": -0.0228,
+      "middle_95_percent_of_runs": [
+        -0.0881,
+        0.0533
+      ]
+    },
+    "adding_the_model_to_the_rules": {
+      "extra_attack_records_caught_per_run": 17.2,
+      "extra_false_alarms_per_run": 264.2,
+      "runs_where_it_caught_nothing_new": 4
+    }
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0"
+  }
+}

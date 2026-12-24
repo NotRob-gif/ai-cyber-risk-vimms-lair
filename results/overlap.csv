@@ -1,0 +1,5 @@
+group,attack_records,legitimate_records
+Both,238,311
+Only the rules,46,248
+Only the model,0,243
+Neither,31,9198

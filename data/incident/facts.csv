@@ -1,0 +1,30 @@
+fact_id,topic,statement,status,basis,source_ids
+F01,Incident,"Vimm's Lair was attacked on December 21, 2026, and its download buttons served malware.",Confirmed,The owner and Censys both say so.,S01;S02;S03
+F02,Incident,Downloads from The Vault and the Emulation Lair were affected.,Confirmed,Stated by the owner and by a moderator.,S03;S04
+F03,Attacker,"A Russian-speaking operator ran the attack by giving short instructions to PentestCode, an open-source AI penetration testing agent.",Reported,"Censys read the operator's exposed files. The owner also says generative AI was used, but his post points to the Censys write-up, so it is not a second source.",S01;S03
+F04,Attacker,The files list 36 target domains and 604 hosts. Five sites had downloads swapped in about 38 hours of activity.,Reported,Counts come from the operator's own files.,S01
+F05,Attacker,Which AI model the agent used.,Unknown,Censys does not name it.,S01
+F06,Entry,An SQL injection flaw in the site's administration code gave the attacker database administrator rights at 19:19 UTC on December 21.,Reported,From the Censys analysis. The owner has not said how the attacker got in.,S01;S11
+F07,Entry,A second flaw let the attacker add options to the 7-Zip commands on two download servers and place web shells there.,Reported,From the Censys analysis.,S01;S11
+F08,Tampering,"59 game archives were replaced, 72 of 83 emulator download icons were repointed, and a script was added to all 129,444 game pages.",Reported,Counts come from the operator's own files.,S01
+F09,Tampering,"The malware was first served as an .exe, then renamed to look like a .zip of the requested game.",Confirmed,"A moderator described this before Censys published, and Censys found the same.",S01;S04
+F10,Persistence,"After the first cleanup the attacker still had a site admin account, two taken-over dormant accounts, a database admin login, triggers that put deleted changes back, and a watchdog that checked the site every 150 seconds.",Reported,From the Censys analysis.,S01
+F11,Persistence,"The bad downloads came back after the first cleanup, and the site had to turn downloads off.",Confirmed,Stated by the owner and by a moderator.,S03;S05
+F12,Timing,The first wave was live for between 1 hour and 2 hours 26 minutes.,Reported,Sources disagree. The owner wrote about an hour. Censys and the moderator's later post put it at 20:15 to 22:41 UTC.,S01;S02;S06
+F13,Timing,Anyone who ran a download between 20:15 UTC on December 21 and 21:30 UTC on December 22 may be infected.,Reported,This is the wider window a moderator gave on December 23. His first post gave a shorter one.,S04;S06
+F14,Malware,"The file is a Windows loader. It installs a remote-control bot, tells Microsoft Defender to skip its folders, and can run commands the attacker sends.",Confirmed,Censys analyzed the files directly.,S01
+F15,Malware,The malware belongs to the MopsStealer family.,Reported,"The owner and a moderator call it that. The Censys write-up does not use the name, but it lists a server and network ports that StepSecurity ties to the same family.",S01;S03;S06;S09
+F16,Malware,"MopsStealer copies browser passwords, cookies, wallets, and chat and game sessions.",Reported,This describes the family in general. No source shows what was taken from people who ran the Vimm's Lair files.,S09
+F17,Impact,How many people ran the file.,Unknown,"VirusTotal had 525 uploads of the loader from 453 sources by December 22. Those are submissions, not infections.",S01
+F18,Impact,"Whether account names, emails, or password hashes were copied from the Vimm's Lair database.",Unknown,"No source says either way. The attacker had database administrator rights, so it was possible.",S01;S03
+F19,Impact,Browsing the site without downloading anything was safe.,Reported,Owner statement.,S03
+F20,Recovery,Downloads were still off on December 24 at 04:14 UTC. The owner says hardening is going well and the attacker has failed to get back in.,Confirmed,This is confirmed as the owner's statement. Nobody independent has checked the fixes.,S03
+F21,Recovery,A moderator warned that a board account named VimmAdmin is not the owner.,Reported,Only the post title was read.,S08
+F22,Response,The person who posted most of the public warnings is a volunteer with no access to the server.,Confirmed,He says so himself.,S04;S05
+F23,Detection,Users noticed the problem before any monitoring did.,Assumption,"Complaints started shortly before 21:00 UTC, about 45 minutes after the first bad file. No source mentions monitoring.",S01;S10
+F24,Response,There was no written and rehearsed incident response plan.,Assumption,Inferred from the first fix not holding and from volunteers handling the warnings. It may be wrong.,S04;S05
+F25,Detection,Served files were not being checked against an independent list of approved hashes.,Assumption,"If they were, the swapped files would have stood out right away.",S01
+F26,Scope,Censys lists five sites with swapped downloads and two more that were broken into. The owner says at least six other sites were attacked.,Reported,The two counts use different definitions.,S01;S03
+F27,Scope,"Other sites were entered through different flaws, including a WordPress plugin flaw at Ziperto and listing files accepted without sign-in at Windows10Download.",Reported,From the Censys analysis.,S01
+F28,Scenario,Account data was copied and the site has to notify its users.,Hypothetical,Made up for risk R-11 and the response exercise. No source says this happened.,
+F29,Scenario,A patient attacker swaps a few files over several weeks without being noticed.,Hypothetical,Made up for the detection experiment (low_and_slow).,

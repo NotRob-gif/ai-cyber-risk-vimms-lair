@@ -1,0 +1,22 @@
+scenario,detector,caught,records,recall,campaigns,noticed,median_minutes_to_first_alert
+account_takeover,Rules,354,354,1.0,60,60,0.0
+archive_swap,Rules,2402,2440,0.9844,60,60,0.0
+installer_swap,Rules,1102,1188,0.9276,60,60,0.0
+link_redirect,Rules,2199,2720,0.8085,60,54,0.0
+low_and_slow,Rules,111,760,0.1461,60,54,12362.9917
+mass_injection,Rules,2337,2400,0.9738,60,60,0.0
+server_file_drop,Rules,146,146,1.0,60,60,0.0
+account_takeover,Isolation Forest,344,354,0.9718,60,60,0.0
+archive_swap,Isolation Forest,2351,2440,0.9635,60,60,0.0
+installer_swap,Isolation Forest,1003,1188,0.8443,60,59,0.0
+link_redirect,Isolation Forest,2698,2720,0.9919,60,60,0.0
+low_and_slow,Isolation Forest,26,760,0.0342,60,21,22370.0
+mass_injection,Isolation Forest,1665,2400,0.6938,60,47,0.0
+server_file_drop,Isolation Forest,62,146,0.4247,60,33,0.0
+account_takeover,Either one,354,354,1.0,60,60,0.0
+archive_swap,Either one,2414,2440,0.9893,60,60,0.0
+installer_swap,Either one,1105,1188,0.9301,60,60,0.0
+link_redirect,Either one,2699,2720,0.9923,60,60,0.0
+low_and_slow,Either one,111,760,0.1461,60,54,12362.9917
+mass_injection,Either one,2337,2400,0.9738,60,60,0.0
+server_file_drop,Either one,146,146,1.0,60,60,0.0

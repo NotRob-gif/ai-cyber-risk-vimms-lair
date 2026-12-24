@@ -1,0 +1,25 @@
+scenario,flagged,records,false_alarm_rate,detector
+bulk_maintenance,97,900,0.1078,Rules
+emulator_release,11,400,0.0275,Rules
+mirror_move,56,300,0.1867,Rules
+popular_item,34,300,0.1133,Rules
+returning_volunteer,169,300,0.5633,Rules
+routine_update,90,7400,0.0122,Rules
+server_upkeep,29,200,0.145,Rules
+urgent_fix,73,200,0.365,Rules
+bulk_maintenance,25,900,0.0278,Isolation Forest
+emulator_release,10,400,0.025,Isolation Forest
+mirror_move,204,300,0.68,Isolation Forest
+popular_item,11,300,0.0367,Isolation Forest
+returning_volunteer,111,300,0.37,Isolation Forest
+routine_update,100,7400,0.0135,Isolation Forest
+server_upkeep,5,200,0.025,Isolation Forest
+urgent_fix,88,200,0.44,Isolation Forest
+bulk_maintenance,97,900,0.1078,Either one
+emulator_release,15,400,0.0375,Either one
+mirror_move,204,300,0.68,Either one
+popular_item,38,300,0.1267,Either one
+returning_volunteer,180,300,0.6,Either one
+routine_update,149,7400,0.0201,Either one
+server_upkeep,31,200,0.155,Either one
+urgent_fix,88,200,0.44,Either one

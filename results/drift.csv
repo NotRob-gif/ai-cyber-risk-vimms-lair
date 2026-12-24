@@ -1,0 +1,7 @@
+month,detector,precision,recall,f1,false_positive_rate,alerts_per_day
+Ordinary month,Rules,0.3369,0.9016,0.4905,0.0559,28.1
+Ordinary month,Isolation Forest,0.3005,0.7556,0.43,0.0554,26.4
+Ordinary month,Either one,0.2615,0.9016,0.4054,0.0802,36.2
+Holiday month,Rules,0.2394,0.9341,0.3811,0.1036,45.4
+Holiday month,Isolation Forest,0.2104,0.8825,0.3398,0.1156,48.8
+Holiday month,Either one,0.1751,0.937,0.295,0.1541,62.2667

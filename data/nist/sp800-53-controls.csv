@@ -1,0 +1,1015 @@
+control_id,title,family
+AC-1,Policy and Procedures,Access Control
+AC-2,Account Management,Access Control
+AC-2(1),Account Management: Automated System Account Management,Access Control
+AC-2(2),Account Management: Automated Temporary and Emergency Account Management,Access Control
+AC-2(3),Account Management: Disable Accounts,Access Control
+AC-2(4),Account Management: Automated Audit Actions,Access Control
+AC-2(5),Account Management: Inactivity Logout,Access Control
+AC-2(6),Account Management: Dynamic Privilege Management,Access Control
+AC-2(7),Account Management: Privileged User Accounts,Access Control
+AC-2(8),Account Management: Dynamic Account Management,Access Control
+AC-2(9),Account Management: Restrictions on Use of Shared and Group Accounts,Access Control
+AC-2(11),Account Management: Usage Conditions,Access Control
+AC-2(12),Account Management: Account Monitoring for Atypical Usage,Access Control
+AC-2(13),Account Management: Disable Accounts for High-risk Individuals,Access Control
+AC-3,Access Enforcement,Access Control
+AC-3(2),Access Enforcement: Dual Authorization,Access Control
+AC-3(3),Access Enforcement: Mandatory Access Control,Access Control
+AC-3(4),Access Enforcement: Discretionary Access Control,Access Control
+AC-3(5),Access Enforcement: Security-relevant Information,Access Control
+AC-3(7),Access Enforcement: Role-based Access Control,Access Control
+AC-3(8),Access Enforcement: Revocation of Access Authorizations,Access Control
+AC-3(9),Access Enforcement: Controlled Release,Access Control
+AC-3(10),Access Enforcement: Audited Override of Access Control Mechanisms,Access Control
+AC-3(11),Access Enforcement: Restrict Access to Specific Information Types,Access Control
+AC-3(12),Access Enforcement: Assert and Enforce Application Access,Access Control
+AC-3(13),Access Enforcement: Attribute-based Access Control,Access Control
+AC-3(14),Access Enforcement: Individual Access,Access Control
+AC-3(15),Access Enforcement: Discretionary and Mandatory Access Control,Access Control
+AC-4,Information Flow Enforcement,Access Control
+AC-4(1),Information Flow Enforcement: Object Security and Privacy Attributes,Access Control
+AC-4(2),Information Flow Enforcement: Processing Domains,Access Control
+AC-4(3),Information Flow Enforcement: Dynamic Information Flow Control,Access Control
+AC-4(4),Information Flow Enforcement: Flow Control of Encrypted Information,Access Control
+AC-4(5),Information Flow Enforcement: Embedded Data Types,Access Control
+AC-4(6),Information Flow Enforcement: Metadata,Access Control
+AC-4(7),Information Flow Enforcement: One-way Flow Mechanisms,Access Control
+AC-4(8),Information Flow Enforcement: Security and Privacy Policy Filters,Access Control
+AC-4(9),Information Flow Enforcement: Human Reviews,Access Control
+AC-4(10),Information Flow Enforcement: Enable and Disable Security or Privacy Policy Filters,Access Control
+AC-4(11),Information Flow Enforcement: Configuration of Security or Privacy Policy Filters,Access Control
+AC-4(12),Information Flow Enforcement: Data Type Identifiers,Access Control
+AC-4(13),Information Flow Enforcement: Decomposition into Policy-relevant Subcomponents,Access Control
+AC-4(14),Information Flow Enforcement: Security or Privacy Policy Filter Constraints,Access Control
+AC-4(15),Information Flow Enforcement: Detection of Unsanctioned Information,Access Control
+AC-4(17),Information Flow Enforcement: Domain Authentication,Access Control
+AC-4(19),Information Flow Enforcement: Validation of Metadata,Access Control
+AC-4(20),Information Flow Enforcement: Approved Solutions,Access Control
+AC-4(21),Information Flow Enforcement: Physical or Logical Separation of Information Flows,Access Control
+AC-4(22),Information Flow Enforcement: Access Only,Access Control
+AC-4(23),Information Flow Enforcement: Modify Non-releasable Information,Access Control
+AC-4(24),Information Flow Enforcement: Internal Normalized Format,Access Control
+AC-4(25),Information Flow Enforcement: Data Sanitization,Access Control
+AC-4(26),Information Flow Enforcement: Audit Filtering Actions,Access Control
+AC-4(27),Information Flow Enforcement: Redundant/Independent Filtering Mechanisms,Access Control
+AC-4(28),Information Flow Enforcement: Linear Filter Pipelines,Access Control
+AC-4(29),Information Flow Enforcement: Filter Orchestration Engines,Access Control
+AC-4(30),Information Flow Enforcement: Filter Mechanisms Using Multiple Processes,Access Control
+AC-4(31),Information Flow Enforcement: Failed Content Transfer Prevention,Access Control
+AC-4(32),Information Flow Enforcement: Process Requirements for Information Transfer,Access Control
+AC-5,Separation of Duties,Access Control
+AC-6,Least Privilege,Access Control
+AC-6(1),Least Privilege: Authorize Access to Security Functions,Access Control
+AC-6(2),Least Privilege: Non-privileged Access for Nonsecurity Functions,Access Control
+AC-6(3),Least Privilege: Network Access to Privileged Commands,Access Control
+AC-6(4),Least Privilege: Separate Processing Domains,Access Control
+AC-6(5),Least Privilege: Privileged Accounts,Access Control
+AC-6(6),Least Privilege: Privileged Access by Non-organizational Users,Access Control
+AC-6(7),Least Privilege: Review of User Privileges,Access Control
+AC-6(8),Least Privilege: Privilege Levels for Code Execution,Access Control
+AC-6(9),Least Privilege: Log Use of Privileged Functions,Access Control
+AC-6(10),Least Privilege: Prohibit Non-privileged Users from Executing Privileged Functions,Access Control
+AC-7,Unsuccessful Logon Attempts,Access Control
+AC-7(2),Unsuccessful Logon Attempts: Purge or Wipe Mobile Device,Access Control
+AC-7(3),Unsuccessful Logon Attempts: Biometric Attempt Limiting,Access Control
+AC-7(4),Unsuccessful Logon Attempts: Use of Alternate Authentication Factor,Access Control
+AC-8,System Use Notification,Access Control
+AC-9,Previous Logon Notification,Access Control
+AC-9(1),Previous Logon Notification: Unsuccessful Logons,Access Control
+AC-9(2),Previous Logon Notification: Successful and Unsuccessful Logons,Access Control
+AC-9(3),Previous Logon Notification: Notification of Account Changes,Access Control
+AC-9(4),Previous Logon Notification: Additional Logon Information,Access Control
+AC-10,Concurrent Session Control,Access Control
+AC-11,Device Lock,Access Control
+AC-11(1),Device Lock: Pattern-hiding Displays,Access Control
+AC-12,Session Termination,Access Control
+AC-12(1),Session Termination: User-initiated Logouts,Access Control
+AC-12(2),Session Termination: Termination Message,Access Control
+AC-12(3),Session Termination: Timeout Warning Message,Access Control
+AC-14,Permitted Actions Without Identification or Authentication,Access Control
+AC-16,Security and Privacy Attributes,Access Control
+AC-16(1),Security and Privacy Attributes: Dynamic Attribute Association,Access Control
+AC-16(2),Security and Privacy Attributes: Attribute Value Changes by Authorized Individuals,Access Control
+AC-16(3),Security and Privacy Attributes: Maintenance of Attribute Associations by System,Access Control
+AC-16(4),Security and Privacy Attributes: Association of Attributes by Authorized Individuals,Access Control
+AC-16(5),Security and Privacy Attributes: Attribute Displays on Objects to Be Output,Access Control
+AC-16(6),Security and Privacy Attributes: Maintenance of Attribute Association,Access Control
+AC-16(7),Security and Privacy Attributes: Consistent Attribute Interpretation,Access Control
+AC-16(8),Security and Privacy Attributes: Association Techniques and Technologies,Access Control
+AC-16(9),Security and Privacy Attributes: Attribute Reassignment — Regrading Mechanisms,Access Control
+AC-16(10),Security and Privacy Attributes: Attribute Configuration by Authorized Individuals,Access Control
+AC-17,Remote Access,Access Control
+AC-17(1),Remote Access: Monitoring and Control,Access Control
+AC-17(2),Remote Access: Protection of Confidentiality and Integrity Using Encryption,Access Control
+AC-17(3),Remote Access: Managed Access Control Points,Access Control
+AC-17(4),Remote Access: Privileged Commands and Access,Access Control
+AC-17(6),Remote Access: Protection of Mechanism Information,Access Control
+AC-17(9),Remote Access: Disconnect or Disable Access,Access Control
+AC-17(10),Remote Access: Authenticate Remote Commands,Access Control
+AC-18,Wireless Access,Access Control
+AC-18(1),Wireless Access: Authentication and Encryption,Access Control
+AC-18(3),Wireless Access: Disable Wireless Networking,Access Control
+AC-18(4),Wireless Access: Restrict Configurations by Users,Access Control
+AC-18(5),Wireless Access: Antennas and Transmission Power Levels,Access Control
+AC-19,Access Control for Mobile Devices,Access Control
+AC-19(4),Access Control for Mobile Devices: Restrictions for Classified Information,Access Control
+AC-19(5),Access Control for Mobile Devices: Full Device or Container-based Encryption,Access Control
+AC-20,Use of External Systems,Access Control
+AC-20(1),Use of External Systems: Limits on Authorized Use,Access Control
+AC-20(2),Use of External Systems: Portable Storage Devices — Restricted Use,Access Control
+AC-20(3),Use of External Systems: Non-organizationally Owned Systems — Restricted Use,Access Control
+AC-20(4),Use of External Systems: Network Accessible Storage Devices — Prohibited Use,Access Control
+AC-20(5),Use of External Systems: Portable Storage Devices — Prohibited Use,Access Control
+AC-21,Information Sharing,Access Control
+AC-21(1),Information Sharing: Automated Decision Support,Access Control
+AC-21(2),Information Sharing: Information Search and Retrieval,Access Control
+AC-22,Publicly Accessible Content,Access Control
+AC-23,Data Mining Protection,Access Control
+AC-24,Access Control Decisions,Access Control
+AC-24(1),Access Control Decisions: Transmit Access Authorization Information,Access Control
+AC-24(2),Access Control Decisions: No User or Process Identity,Access Control
+AC-25,Reference Monitor,Access Control
+AT-1,Policy and Procedures,Awareness and Training
+AT-2,Literacy Training and Awareness,Awareness and Training
+AT-2(1),Literacy Training and Awareness: Practical Exercises,Awareness and Training
+AT-2(2),Literacy Training and Awareness: Insider Threat,Awareness and Training
+AT-2(3),Literacy Training and Awareness: Social Engineering and Mining,Awareness and Training
+AT-2(4),Literacy Training and Awareness: Suspicious Communications and Anomalous System Behavior,Awareness and Training
+AT-2(5),Literacy Training and Awareness: Advanced Persistent Threat,Awareness and Training
+AT-2(6),Literacy Training and Awareness: Cyber Threat Environment,Awareness and Training
+AT-3,Role-based Training,Awareness and Training
+AT-3(1),Role-based Training: Environmental Controls,Awareness and Training
+AT-3(2),Role-based Training: Physical Security Controls,Awareness and Training
+AT-3(3),Role-based Training: Practical Exercises,Awareness and Training
+AT-3(5),Role-based Training: Processing Personally Identifiable Information,Awareness and Training
+AT-4,Training Records,Awareness and Training
+AT-6,Training Feedback,Awareness and Training
+AU-1,Policy and Procedures,Audit and Accountability
+AU-2,Event Logging,Audit and Accountability
+AU-3,Content of Audit Records,Audit and Accountability
+AU-3(1),Content of Audit Records: Additional Audit Information,Audit and Accountability
+AU-3(3),Content of Audit Records: Limit Personally Identifiable Information Elements,Audit and Accountability
+AU-4,Audit Log Storage Capacity,Audit and Accountability
+AU-4(1),Audit Log Storage Capacity: Transfer to Alternate Storage,Audit and Accountability
+AU-5,Response to Audit Logging Process Failures,Audit and Accountability
+AU-5(1),Response to Audit Logging Process Failures: Storage Capacity Warning,Audit and Accountability
+AU-5(2),Response to Audit Logging Process Failures: Real-time Alerts,Audit and Accountability
+AU-5(3),Response to Audit Logging Process Failures: Configurable Traffic Volume Thresholds,Audit and Accountability
+AU-5(4),Response to Audit Logging Process Failures: Shutdown on Failure,Audit and Accountability
+AU-5(5),Response to Audit Logging Process Failures: Alternate Audit Logging Capability,Audit and Accountability
+AU-6,"Audit Record Review, Analysis, and Reporting",Audit and Accountability
+AU-6(1),"Audit Record Review, Analysis, and Reporting: Automated Process Integration",Audit and Accountability
+AU-6(3),"Audit Record Review, Analysis, and Reporting: Correlate Audit Record Repositories",Audit and Accountability
+AU-6(4),"Audit Record Review, Analysis, and Reporting: Central Review and Analysis",Audit and Accountability
+AU-6(5),"Audit Record Review, Analysis, and Reporting: Integrated Analysis of Audit Records",Audit and Accountability
+AU-6(6),"Audit Record Review, Analysis, and Reporting: Correlation with Physical Monitoring",Audit and Accountability
+AU-6(7),"Audit Record Review, Analysis, and Reporting: Permitted Actions",Audit and Accountability
+AU-6(8),"Audit Record Review, Analysis, and Reporting: Full Text Analysis of Privileged Commands",Audit and Accountability
+AU-6(9),"Audit Record Review, Analysis, and Reporting: Correlation with Information from Nontechnical Sources",Audit and Accountability
+AU-7,Audit Record Reduction and Report Generation,Audit and Accountability
+AU-7(1),Audit Record Reduction and Report Generation: Automatic Processing,Audit and Accountability
+AU-8,Time Stamps,Audit and Accountability
+AU-9,Protection of Audit Information,Audit and Accountability
+AU-9(1),Protection of Audit Information: Hardware Write-once Media,Audit and Accountability
+AU-9(2),Protection of Audit Information: Store on Separate Physical Systems or Components,Audit and Accountability
+AU-9(3),Protection of Audit Information: Cryptographic Protection,Audit and Accountability
+AU-9(4),Protection of Audit Information: Access by Subset of Privileged Users,Audit and Accountability
+AU-9(5),Protection of Audit Information: Dual Authorization,Audit and Accountability
+AU-9(6),Protection of Audit Information: Read-only Access,Audit and Accountability
+AU-9(7),Protection of Audit Information: Store on Component with Different Operating System,Audit and Accountability
+AU-10,Non-repudiation,Audit and Accountability
+AU-10(1),Non-repudiation: Association of Identities,Audit and Accountability
+AU-10(2),Non-repudiation: Validate Binding of Information Producer Identity,Audit and Accountability
+AU-10(3),Non-repudiation: Chain of Custody,Audit and Accountability
+AU-10(4),Non-repudiation: Validate Binding of Information Reviewer Identity,Audit and Accountability
+AU-11,Audit Record Retention,Audit and Accountability
+AU-11(1),Audit Record Retention: Long-term Retrieval Capability,Audit and Accountability
+AU-12,Audit Record Generation,Audit and Accountability
+AU-12(1),Audit Record Generation: System-wide and Time-correlated Audit Trail,Audit and Accountability
+AU-12(2),Audit Record Generation: Standardized Formats,Audit and Accountability
+AU-12(3),Audit Record Generation: Changes by Authorized Individuals,Audit and Accountability
+AU-12(4),Audit Record Generation: Query Parameter Audits of Personally Identifiable Information,Audit and Accountability
+AU-13,Monitoring for Information Disclosure,Audit and Accountability
+AU-13(1),Monitoring for Information Disclosure: Use of Automated Tools,Audit and Accountability
+AU-13(2),Monitoring for Information Disclosure: Review of Monitored Sites,Audit and Accountability
+AU-13(3),Monitoring for Information Disclosure: Unauthorized Replication of Information,Audit and Accountability
+AU-14,Session Audit,Audit and Accountability
+AU-14(1),Session Audit: System Start-up,Audit and Accountability
+AU-14(3),Session Audit: Remote Viewing and Listening,Audit and Accountability
+AU-16,Cross-organizational Audit Logging,Audit and Accountability
+AU-16(1),Cross-organizational Audit Logging: Identity Preservation,Audit and Accountability
+AU-16(2),Cross-organizational Audit Logging: Sharing of Audit Information,Audit and Accountability
+AU-16(3),Cross-organizational Audit Logging: Disassociability,Audit and Accountability
+CA-1,Policy and Procedures,"Assessment, Authorization, and Monitoring"
+CA-2,Control Assessments,"Assessment, Authorization, and Monitoring"
+CA-2(1),Control Assessments: Independent Assessors,"Assessment, Authorization, and Monitoring"
+CA-2(2),Control Assessments: Specialized Assessments,"Assessment, Authorization, and Monitoring"
+CA-2(3),Control Assessments: Leveraging Results from External Organizations,"Assessment, Authorization, and Monitoring"
+CA-3,Information Exchange,"Assessment, Authorization, and Monitoring"
+CA-3(6),Information Exchange: Transfer Authorizations,"Assessment, Authorization, and Monitoring"
+CA-3(7),Information Exchange: Transitive Information Exchanges,"Assessment, Authorization, and Monitoring"
+CA-5,Plan of Action and Milestones,"Assessment, Authorization, and Monitoring"
+CA-5(1),Plan of Action and Milestones: Automation Support for Accuracy and Currency,"Assessment, Authorization, and Monitoring"
+CA-6,Authorization,"Assessment, Authorization, and Monitoring"
+CA-6(1),Authorization: Joint Authorization — Intra-organization,"Assessment, Authorization, and Monitoring"
+CA-6(2),Authorization: Joint Authorization — Inter-organization,"Assessment, Authorization, and Monitoring"
+CA-7,Continuous Monitoring,"Assessment, Authorization, and Monitoring"
+CA-7(1),Continuous Monitoring: Independent Assessment,"Assessment, Authorization, and Monitoring"
+CA-7(3),Continuous Monitoring: Trend Analyses,"Assessment, Authorization, and Monitoring"
+CA-7(4),Continuous Monitoring: Risk Monitoring,"Assessment, Authorization, and Monitoring"
+CA-7(5),Continuous Monitoring: Consistency Analysis,"Assessment, Authorization, and Monitoring"
+CA-7(6),Continuous Monitoring: Automation Support for Monitoring,"Assessment, Authorization, and Monitoring"
+CA-8,Penetration Testing,"Assessment, Authorization, and Monitoring"
+CA-8(1),Penetration Testing: Independent Penetration Testing Agent or Team,"Assessment, Authorization, and Monitoring"
+CA-8(2),Penetration Testing: Red Team Exercises,"Assessment, Authorization, and Monitoring"
+CA-8(3),Penetration Testing: Facility Penetration Testing,"Assessment, Authorization, and Monitoring"
+CA-9,Internal System Connections,"Assessment, Authorization, and Monitoring"
+CA-9(1),Internal System Connections: Compliance Checks,"Assessment, Authorization, and Monitoring"
+CM-1,Policy and Procedures,Configuration Management
+CM-2,Baseline Configuration,Configuration Management
+CM-2(2),Baseline Configuration: Automation Support for Accuracy and Currency,Configuration Management
+CM-2(3),Baseline Configuration: Retention of Previous Configurations,Configuration Management
+CM-2(6),Baseline Configuration: Development and Test Environments,Configuration Management
+CM-2(7),Baseline Configuration: Configure Systems and Components for High-risk Areas,Configuration Management
+CM-3,Configuration Change Control,Configuration Management
+CM-3(1),"Configuration Change Control: Automated Documentation, Notification, and Prohibition of Changes",Configuration Management
+CM-3(2),"Configuration Change Control: Testing, Validation, and Documentation of Changes",Configuration Management
+CM-3(3),Configuration Change Control: Automated Change Implementation,Configuration Management
+CM-3(4),Configuration Change Control: Security and Privacy Representatives,Configuration Management
+CM-3(5),Configuration Change Control: Automated Security Response,Configuration Management
+CM-3(6),Configuration Change Control: Cryptography Management,Configuration Management
+CM-3(7),Configuration Change Control: Review System Changes,Configuration Management
+CM-3(8),Configuration Change Control: Prevent or Restrict Configuration Changes,Configuration Management
+CM-4,Impact Analyses,Configuration Management
+CM-4(1),Impact Analyses: Separate Test Environments,Configuration Management
+CM-4(2),Impact Analyses: Verification of Controls,Configuration Management
+CM-5,Access Restrictions for Change,Configuration Management
+CM-5(1),Access Restrictions for Change: Automated Access Enforcement and Audit Records,Configuration Management
+CM-5(4),Access Restrictions for Change: Dual Authorization,Configuration Management
+CM-5(5),Access Restrictions for Change: Privilege Limitation for Production and Operation,Configuration Management
+CM-5(6),Access Restrictions for Change: Limit Library Privileges,Configuration Management
+CM-6,Configuration Settings,Configuration Management
+CM-6(1),"Configuration Settings: Automated Management, Application, and Verification",Configuration Management
+CM-6(2),Configuration Settings: Respond to Unauthorized Changes,Configuration Management
+CM-7,Least Functionality,Configuration Management
+CM-7(1),Least Functionality: Periodic Review,Configuration Management
+CM-7(2),Least Functionality: Prevent Program Execution,Configuration Management
+CM-7(3),Least Functionality: Registration Compliance,Configuration Management
+CM-7(4),Least Functionality: Unauthorized Software — Deny-by-exception,Configuration Management
+CM-7(5),Least Functionality: Authorized Software — Allow-by-exception,Configuration Management
+CM-7(6),Least Functionality: Confined Environments with Limited Privileges,Configuration Management
+CM-7(7),Least Functionality: Code Execution in Protected Environments,Configuration Management
+CM-7(8),Least Functionality: Binary or Machine Executable Code,Configuration Management
+CM-7(9),Least Functionality: Prohibiting The Use of Unauthorized Hardware,Configuration Management
+CM-8,System Component Inventory,Configuration Management
+CM-8(1),System Component Inventory: Updates During Installation and Removal,Configuration Management
+CM-8(2),System Component Inventory: Automated Maintenance,Configuration Management
+CM-8(3),System Component Inventory: Automated Unauthorized Component Detection,Configuration Management
+CM-8(4),System Component Inventory: Accountability Information,Configuration Management
+CM-8(6),System Component Inventory: Assessed Configurations and Approved Deviations,Configuration Management
+CM-8(7),System Component Inventory: Centralized Repository,Configuration Management
+CM-8(8),System Component Inventory: Automated Location Tracking,Configuration Management
+CM-8(9),System Component Inventory: Assignment of Components to Systems,Configuration Management
+CM-9,Configuration Management Plan,Configuration Management
+CM-9(1),Configuration Management Plan: Assignment of Responsibility,Configuration Management
+CM-10,Software Usage Restrictions,Configuration Management
+CM-10(1),Software Usage Restrictions: Open-source Software,Configuration Management
+CM-11,User-installed Software,Configuration Management
+CM-11(2),User-installed Software: Software Installation with Privileged Status,Configuration Management
+CM-11(3),User-installed Software: Automated Enforcement and Monitoring,Configuration Management
+CM-12,Information Location,Configuration Management
+CM-12(1),Information Location: Automated Tools to Support Information Location,Configuration Management
+CM-13,Data Action Mapping,Configuration Management
+CM-14,Signed Components,Configuration Management
+CP-1,Policy and Procedures,Contingency Planning
+CP-2,Contingency Plan,Contingency Planning
+CP-2(1),Contingency Plan: Coordinate with Related Plans,Contingency Planning
+CP-2(2),Contingency Plan: Capacity Planning,Contingency Planning
+CP-2(3),Contingency Plan: Resume Mission and Business Functions,Contingency Planning
+CP-2(5),Contingency Plan: Continue Mission and Business Functions,Contingency Planning
+CP-2(6),Contingency Plan: Alternate Processing and Storage Sites,Contingency Planning
+CP-2(7),Contingency Plan: Coordinate with External Service Providers,Contingency Planning
+CP-2(8),Contingency Plan: Identify Critical Assets,Contingency Planning
+CP-3,Contingency Training,Contingency Planning
+CP-3(1),Contingency Training: Simulated Events,Contingency Planning
+CP-3(2),Contingency Training: Mechanisms Used in Training Environments,Contingency Planning
+CP-4,Contingency Plan Testing,Contingency Planning
+CP-4(1),Contingency Plan Testing: Coordinate with Related Plans,Contingency Planning
+CP-4(2),Contingency Plan Testing: Alternate Processing Site,Contingency Planning
+CP-4(3),Contingency Plan Testing: Automated Testing,Contingency Planning
+CP-4(4),Contingency Plan Testing: Full Recovery and Reconstitution,Contingency Planning
+CP-4(5),Contingency Plan Testing: Self-challenge,Contingency Planning
+CP-6,Alternate Storage Site,Contingency Planning
+CP-6(1),Alternate Storage Site: Separation from Primary Site,Contingency Planning
+CP-6(2),Alternate Storage Site: Recovery Time and Recovery Point Objectives,Contingency Planning
+CP-6(3),Alternate Storage Site: Accessibility,Contingency Planning
+CP-7,Alternate Processing Site,Contingency Planning
+CP-7(1),Alternate Processing Site: Separation from Primary Site,Contingency Planning
+CP-7(2),Alternate Processing Site: Accessibility,Contingency Planning
+CP-7(3),Alternate Processing Site: Priority of Service,Contingency Planning
+CP-7(4),Alternate Processing Site: Preparation for Use,Contingency Planning
+CP-7(6),Alternate Processing Site: Inability to Return to Primary Site,Contingency Planning
+CP-8,Telecommunications Services,Contingency Planning
+CP-8(1),Telecommunications Services: Priority of Service Provisions,Contingency Planning
+CP-8(2),Telecommunications Services: Single Points of Failure,Contingency Planning
+CP-8(3),Telecommunications Services: Separation of Primary and Alternate Providers,Contingency Planning
+CP-8(4),Telecommunications Services: Provider Contingency Plan,Contingency Planning
+CP-8(5),Telecommunications Services: Alternate Telecommunication Service Testing,Contingency Planning
+CP-9,System Backup,Contingency Planning
+CP-9(1),System Backup: Testing for Reliability and Integrity,Contingency Planning
+CP-9(2),System Backup: Test Restoration Using Sampling,Contingency Planning
+CP-9(3),System Backup: Separate Storage for Critical Information,Contingency Planning
+CP-9(5),System Backup: Transfer to Alternate Storage Site,Contingency Planning
+CP-9(6),System Backup: Redundant Secondary System,Contingency Planning
+CP-9(7),System Backup: Dual Authorization for Deletion or Destruction,Contingency Planning
+CP-9(8),System Backup: Cryptographic Protection,Contingency Planning
+CP-10,System Recovery and Reconstitution,Contingency Planning
+CP-10(2),System Recovery and Reconstitution: Transaction Recovery,Contingency Planning
+CP-10(4),System Recovery and Reconstitution: Restore Within Time Period,Contingency Planning
+CP-10(6),System Recovery and Reconstitution: Component Protection,Contingency Planning
+CP-11,Alternate Communications Protocols,Contingency Planning
+CP-12,Safe Mode,Contingency Planning
+CP-13,Alternative Security Mechanisms,Contingency Planning
+IA-1,Policy and Procedures,Identification and Authentication
+IA-2,Identification and Authentication (Organizational Users),Identification and Authentication
+IA-2(1),Identification and Authentication (Organizational Users): Multi-factor Authentication to Privileged Accounts,Identification and Authentication
+IA-2(2),Identification and Authentication (Organizational Users): Multi-factor Authentication to Non-privileged Accounts,Identification and Authentication
+IA-2(5),Identification and Authentication (Organizational Users): Individual Authentication with Group Authentication,Identification and Authentication
+IA-2(6),Identification and Authentication (Organizational Users): Access to Accounts —separate Device,Identification and Authentication
+IA-2(8),Identification and Authentication (Organizational Users): Access to Accounts — Replay Resistant,Identification and Authentication
+IA-2(10),Identification and Authentication (Organizational Users): Single Sign-on,Identification and Authentication
+IA-2(12),Identification and Authentication (Organizational Users): Acceptance of PIV Credentials,Identification and Authentication
+IA-2(13),Identification and Authentication (Organizational Users): Out-of-band Authentication,Identification and Authentication
+IA-3,Device Identification and Authentication,Identification and Authentication
+IA-3(1),Device Identification and Authentication: Cryptographic Bidirectional Authentication,Identification and Authentication
+IA-3(3),Device Identification and Authentication: Dynamic Address Allocation,Identification and Authentication
+IA-3(4),Device Identification and Authentication: Device Attestation,Identification and Authentication
+IA-4,Identifier Management,Identification and Authentication
+IA-4(1),Identifier Management: Prohibit Account Identifiers as Public Identifiers,Identification and Authentication
+IA-4(4),Identifier Management: Identify User Status,Identification and Authentication
+IA-4(5),Identifier Management: Dynamic Management,Identification and Authentication
+IA-4(6),Identifier Management: Cross-organization Management,Identification and Authentication
+IA-4(8),Identifier Management: Pairwise Pseudonymous Identifiers,Identification and Authentication
+IA-4(9),Identifier Management: Attribute Maintenance and Protection,Identification and Authentication
+IA-5,Authenticator Management,Identification and Authentication
+IA-5(1),Authenticator Management: Password-based Authentication,Identification and Authentication
+IA-5(2),Authenticator Management: Public Key-based Authentication,Identification and Authentication
+IA-5(5),Authenticator Management: Change Authenticators Prior to Delivery,Identification and Authentication
+IA-5(6),Authenticator Management: Protection of Authenticators,Identification and Authentication
+IA-5(7),Authenticator Management: No Embedded Unencrypted Static Authenticators,Identification and Authentication
+IA-5(8),Authenticator Management: Multiple System Accounts,Identification and Authentication
+IA-5(9),Authenticator Management: Federated Credential Management,Identification and Authentication
+IA-5(10),Authenticator Management: Dynamic Credential Binding,Identification and Authentication
+IA-5(12),Authenticator Management: Biometric Authentication Performance,Identification and Authentication
+IA-5(13),Authenticator Management: Expiration of Cached Authenticators,Identification and Authentication
+IA-5(14),Authenticator Management: Managing Content of PKI Trust Stores,Identification and Authentication
+IA-5(15),Authenticator Management: GSA-approved Products and Services,Identification and Authentication
+IA-5(16),Authenticator Management: In-person or Trusted External Party Authenticator Issuance,Identification and Authentication
+IA-5(17),Authenticator Management: Presentation Attack Detection for Biometric Authenticators,Identification and Authentication
+IA-5(18),Authenticator Management: Password Managers,Identification and Authentication
+IA-6,Authentication Feedback,Identification and Authentication
+IA-7,Cryptographic Module Authentication,Identification and Authentication
+IA-8,Identification and Authentication (Non-organizational Users),Identification and Authentication
+IA-8(1),Identification and Authentication (Non-organizational Users): Acceptance of PIV Credentials from Other Agencies,Identification and Authentication
+IA-8(2),Identification and Authentication (Non-organizational Users): Acceptance of External Authenticators,Identification and Authentication
+IA-8(4),Identification and Authentication (Non-organizational Users): Use of Defined Profiles,Identification and Authentication
+IA-8(5),Identification and Authentication (Non-organizational Users): Acceptance of PIV-I Credentials,Identification and Authentication
+IA-8(6),Identification and Authentication (Non-organizational Users): Disassociability,Identification and Authentication
+IA-9,Service Identification and Authentication,Identification and Authentication
+IA-10,Adaptive Authentication,Identification and Authentication
+IA-11,Re-authentication,Identification and Authentication
+IA-12,Identity Proofing,Identification and Authentication
+IA-12(1),Identity Proofing: Supervisor Authorization,Identification and Authentication
+IA-12(2),Identity Proofing: Identity Evidence,Identification and Authentication
+IA-12(3),Identity Proofing: Identity Evidence Validation and Verification,Identification and Authentication
+IA-12(4),Identity Proofing: In-person Validation and Verification,Identification and Authentication
+IA-12(5),Identity Proofing: Address Confirmation,Identification and Authentication
+IA-12(6),Identity Proofing: Accept Externally-proofed Identities,Identification and Authentication
+IA-13,Identity Providers and Authorization Servers,Identification and Authentication
+IA-13(1),Identity Providers and Authorization Servers: Protection of Cryptographic Keys,Identification and Authentication
+IA-13(2),Identity Providers and Authorization Servers: Verification of Identity Assertions and Access Tokens,Identification and Authentication
+IA-13(3),Identity Providers and Authorization Servers: Token Management,Identification and Authentication
+IR-1,Policy and Procedures,Incident Response
+IR-2,Incident Response Training,Incident Response
+IR-2(1),Incident Response Training: Simulated Events,Incident Response
+IR-2(2),Incident Response Training: Automated Training Environments,Incident Response
+IR-2(3),Incident Response Training: Breach,Incident Response
+IR-3,Incident Response Testing,Incident Response
+IR-3(1),Incident Response Testing: Automated Testing,Incident Response
+IR-3(2),Incident Response Testing: Coordination with Related Plans,Incident Response
+IR-3(3),Incident Response Testing: Continuous Improvement,Incident Response
+IR-4,Incident Handling,Incident Response
+IR-4(1),Incident Handling: Automated Incident Handling Processes,Incident Response
+IR-4(2),Incident Handling: Dynamic Reconfiguration,Incident Response
+IR-4(3),Incident Handling: Continuity of Operations,Incident Response
+IR-4(4),Incident Handling: Information Correlation,Incident Response
+IR-4(5),Incident Handling: Automatic Disabling of System,Incident Response
+IR-4(6),Incident Handling: Insider Threats,Incident Response
+IR-4(7),Incident Handling: Insider Threats — Intra-organization Coordination,Incident Response
+IR-4(8),Incident Handling: Correlation with External Organizations,Incident Response
+IR-4(9),Incident Handling: Dynamic Response Capability,Incident Response
+IR-4(10),Incident Handling: Supply Chain Coordination,Incident Response
+IR-4(11),Incident Handling: Integrated Incident Response Team,Incident Response
+IR-4(12),Incident Handling: Malicious Code and Forensic Analysis,Incident Response
+IR-4(13),Incident Handling: Behavior Analysis,Incident Response
+IR-4(14),Incident Handling: Security Operations Center,Incident Response
+IR-4(15),Incident Handling: Public Relations and Reputation Repair,Incident Response
+IR-5,Incident Monitoring,Incident Response
+IR-5(1),"Incident Monitoring: Automated Tracking, Data Collection, and Analysis",Incident Response
+IR-6,Incident Reporting,Incident Response
+IR-6(1),Incident Reporting: Automated Reporting,Incident Response
+IR-6(2),Incident Reporting: Vulnerabilities Related to Incidents,Incident Response
+IR-6(3),Incident Reporting: Supply Chain Coordination,Incident Response
+IR-7,Incident Response Assistance,Incident Response
+IR-7(1),Incident Response Assistance: Automation Support for Availability of Information and Support,Incident Response
+IR-7(2),Incident Response Assistance: Coordination with External Providers,Incident Response
+IR-8,Incident Response Plan,Incident Response
+IR-8(1),Incident Response Plan: Breaches,Incident Response
+IR-9,Information Spillage Response,Incident Response
+IR-9(2),Information Spillage Response: Training,Incident Response
+IR-9(3),Information Spillage Response: Post-spill Operations,Incident Response
+IR-9(4),Information Spillage Response: Exposure to Unauthorized Personnel,Incident Response
+MA-1,Policy and Procedures,Maintenance
+MA-2,Controlled Maintenance,Maintenance
+MA-2(2),Controlled Maintenance: Automated Maintenance Activities,Maintenance
+MA-3,Maintenance Tools,Maintenance
+MA-3(1),Maintenance Tools: Inspect Tools,Maintenance
+MA-3(2),Maintenance Tools: Inspect Media,Maintenance
+MA-3(3),Maintenance Tools: Prevent Unauthorized Removal,Maintenance
+MA-3(4),Maintenance Tools: Restricted Tool Use,Maintenance
+MA-3(5),Maintenance Tools: Execution with Privilege,Maintenance
+MA-3(6),Maintenance Tools: Software Updates and Patches,Maintenance
+MA-4,Nonlocal Maintenance,Maintenance
+MA-4(1),Nonlocal Maintenance: Logging and Review,Maintenance
+MA-4(3),Nonlocal Maintenance: Comparable Security and Sanitization,Maintenance
+MA-4(4),Nonlocal Maintenance: Authentication and Separation of Maintenance Sessions,Maintenance
+MA-4(5),Nonlocal Maintenance: Approvals and Notifications,Maintenance
+MA-4(6),Nonlocal Maintenance: Cryptographic Protection,Maintenance
+MA-4(7),Nonlocal Maintenance: Disconnect Verification,Maintenance
+MA-5,Maintenance Personnel,Maintenance
+MA-5(1),Maintenance Personnel: Individuals Without Appropriate Access,Maintenance
+MA-5(2),Maintenance Personnel: Security Clearances for Classified Systems,Maintenance
+MA-5(3),Maintenance Personnel: Citizenship Requirements for Classified Systems,Maintenance
+MA-5(4),Maintenance Personnel: Foreign Nationals,Maintenance
+MA-5(5),Maintenance Personnel: Non-system Maintenance,Maintenance
+MA-6,Timely Maintenance,Maintenance
+MA-6(1),Timely Maintenance: Preventive Maintenance,Maintenance
+MA-6(2),Timely Maintenance: Predictive Maintenance,Maintenance
+MA-6(3),Timely Maintenance: Automated Support for Predictive Maintenance,Maintenance
+MA-7,Field Maintenance,Maintenance
+MP-1,Policy and Procedures,Media Protection
+MP-2,Media Access,Media Protection
+MP-3,Media Marking,Media Protection
+MP-4,Media Storage,Media Protection
+MP-4(2),Media Storage: Automated Restricted Access,Media Protection
+MP-5,Media Transport,Media Protection
+MP-5(3),Media Transport: Custodians,Media Protection
+MP-6,Media Sanitization,Media Protection
+MP-6(1),"Media Sanitization: Review, Approve, Track, Document, and Verify",Media Protection
+MP-6(2),Media Sanitization: Equipment Testing,Media Protection
+MP-6(3),Media Sanitization: Nondestructive Techniques,Media Protection
+MP-6(7),Media Sanitization: Dual Authorization,Media Protection
+MP-6(8),Media Sanitization: Remote Purging or Wiping of Information,Media Protection
+MP-7,Media Use,Media Protection
+MP-7(2),Media Use: Prohibit Use of Sanitization-resistant Media,Media Protection
+MP-8,Media Downgrading,Media Protection
+MP-8(1),Media Downgrading: Documentation of Process,Media Protection
+MP-8(2),Media Downgrading: Equipment Testing,Media Protection
+MP-8(3),Media Downgrading: Controlled Unclassified Information,Media Protection
+MP-8(4),Media Downgrading: Classified Information,Media Protection
+PE-1,Policy and Procedures,Physical and Environmental Protection
+PE-2,Physical Access Authorizations,Physical and Environmental Protection
+PE-2(1),Physical Access Authorizations: Access by Position or Role,Physical and Environmental Protection
+PE-2(2),Physical Access Authorizations: Two Forms of Identification,Physical and Environmental Protection
+PE-2(3),Physical Access Authorizations: Restrict Unescorted Access,Physical and Environmental Protection
+PE-3,Physical Access Control,Physical and Environmental Protection
+PE-3(1),Physical Access Control: System Access,Physical and Environmental Protection
+PE-3(2),Physical Access Control: Facility and Systems,Physical and Environmental Protection
+PE-3(3),Physical Access Control: Continuous Guards,Physical and Environmental Protection
+PE-3(4),Physical Access Control: Lockable Casings,Physical and Environmental Protection
+PE-3(5),Physical Access Control: Tamper Protection,Physical and Environmental Protection
+PE-3(7),Physical Access Control: Physical Barriers,Physical and Environmental Protection
+PE-3(8),Physical Access Control: Access Control Vestibules,Physical and Environmental Protection
+PE-4,Access Control for Transmission,Physical and Environmental Protection
+PE-5,Access Control for Output Devices,Physical and Environmental Protection
+PE-5(2),Access Control for Output Devices: Link to Individual Identity,Physical and Environmental Protection
+PE-6,Monitoring Physical Access,Physical and Environmental Protection
+PE-6(1),Monitoring Physical Access: Intrusion Alarms and Surveillance Equipment,Physical and Environmental Protection
+PE-6(2),Monitoring Physical Access: Automated Intrusion Recognition and Responses,Physical and Environmental Protection
+PE-6(3),Monitoring Physical Access: Video Surveillance,Physical and Environmental Protection
+PE-6(4),Monitoring Physical Access: Monitoring Physical Access to Systems,Physical and Environmental Protection
+PE-8,Visitor Access Records,Physical and Environmental Protection
+PE-8(1),Visitor Access Records: Automated Records Maintenance and Review,Physical and Environmental Protection
+PE-8(3),Visitor Access Records: Limit Personally Identifiable Information Elements,Physical and Environmental Protection
+PE-9,Power Equipment and Cabling,Physical and Environmental Protection
+PE-9(1),Power Equipment and Cabling: Redundant Cabling,Physical and Environmental Protection
+PE-9(2),Power Equipment and Cabling: Automatic Voltage Controls,Physical and Environmental Protection
+PE-10,Emergency Shutoff,Physical and Environmental Protection
+PE-11,Emergency Power,Physical and Environmental Protection
+PE-11(1),Emergency Power: Alternate Power Supply — Minimal Operational Capability,Physical and Environmental Protection
+PE-11(2),Emergency Power: Alternate Power Supply — Self-contained,Physical and Environmental Protection
+PE-12,Emergency Lighting,Physical and Environmental Protection
+PE-12(1),Emergency Lighting: Essential Mission and Business Functions,Physical and Environmental Protection
+PE-13,Fire Protection,Physical and Environmental Protection
+PE-13(1),Fire Protection: Detection Systems — Automatic Activation and Notification,Physical and Environmental Protection
+PE-13(2),Fire Protection: Suppression Systems — Automatic Activation and Notification,Physical and Environmental Protection
+PE-13(4),Fire Protection: Inspections,Physical and Environmental Protection
+PE-14,Environmental Controls,Physical and Environmental Protection
+PE-14(1),Environmental Controls: Automatic Controls,Physical and Environmental Protection
+PE-14(2),Environmental Controls: Monitoring with Alarms and Notifications,Physical and Environmental Protection
+PE-15,Water Damage Protection,Physical and Environmental Protection
+PE-15(1),Water Damage Protection: Automation Support,Physical and Environmental Protection
+PE-16,Delivery and Removal,Physical and Environmental Protection
+PE-17,Alternate Work Site,Physical and Environmental Protection
+PE-18,Location of System Components,Physical and Environmental Protection
+PE-19,Information Leakage,Physical and Environmental Protection
+PE-19(1),Information Leakage: National Emissions Policies and Procedures,Physical and Environmental Protection
+PE-20,Asset Monitoring and Tracking,Physical and Environmental Protection
+PE-21,Electromagnetic Pulse Protection,Physical and Environmental Protection
+PE-22,Component Marking,Physical and Environmental Protection
+PE-23,Facility Location,Physical and Environmental Protection
+PL-1,Policy and Procedures,Planning
+PL-2,System Security and Privacy Plans,Planning
+PL-4,Rules of Behavior,Planning
+PL-4(1),Rules of Behavior: Social Media and External Site/Application Usage Restrictions,Planning
+PL-7,Concept of Operations,Planning
+PL-8,Security and Privacy Architectures,Planning
+PL-8(1),Security and Privacy Architectures: Defense in Depth,Planning
+PL-8(2),Security and Privacy Architectures: Supplier Diversity,Planning
+PL-9,Central Management,Planning
+PL-10,Baseline Selection,Planning
+PL-11,Baseline Tailoring,Planning
+PM-1,Information Security Program Plan,Program Management
+PM-2,Information Security Program Leadership Role,Program Management
+PM-3,Information Security and Privacy Resources,Program Management
+PM-4,Plan of Action and Milestones Process,Program Management
+PM-5,System Inventory,Program Management
+PM-5(1),System Inventory: Inventory of Personally Identifiable Information,Program Management
+PM-6,Measures of Performance,Program Management
+PM-7,Enterprise Architecture,Program Management
+PM-7(1),Enterprise Architecture: Offloading,Program Management
+PM-8,Critical Infrastructure Plan,Program Management
+PM-9,Risk Management Strategy,Program Management
+PM-10,Authorization Process,Program Management
+PM-11,Mission and Business Process Definition,Program Management
+PM-12,Insider Threat Program,Program Management
+PM-13,Security and Privacy Workforce,Program Management
+PM-14,"Testing, Training, and Monitoring",Program Management
+PM-15,Security and Privacy Groups and Associations,Program Management
+PM-16,Threat Awareness Program,Program Management
+PM-16(1),Threat Awareness Program: Automated Means for Sharing Threat Intelligence,Program Management
+PM-17,Protecting Controlled Unclassified Information on External Systems,Program Management
+PM-18,Privacy Program Plan,Program Management
+PM-19,Privacy Program Leadership Role,Program Management
+PM-20,Dissemination of Privacy Program Information,Program Management
+PM-20(1),"Dissemination of Privacy Program Information: Privacy Policies on Websites, Applications, and Digital Services",Program Management
+PM-21,Accounting of Disclosures,Program Management
+PM-22,Personally Identifiable Information Quality Management,Program Management
+PM-23,Data Governance Body,Program Management
+PM-24,Data Integrity Board,Program Management
+PM-25,"Minimization of Personally Identifiable Information Used in Testing, Training, and Research",Program Management
+PM-26,Complaint Management,Program Management
+PM-27,Privacy Reporting,Program Management
+PM-28,Risk Framing,Program Management
+PM-29,Risk Management Program Leadership Roles,Program Management
+PM-30,Supply Chain Risk Management Strategy,Program Management
+PM-30(1),Supply Chain Risk Management Strategy: Suppliers of Critical or Mission-essential Items,Program Management
+PM-31,Continuous Monitoring Strategy,Program Management
+PM-32,Purposing,Program Management
+PS-1,Policy and Procedures,Personnel Security
+PS-2,Position Risk Designation,Personnel Security
+PS-3,Personnel Screening,Personnel Security
+PS-3(1),Personnel Screening: Classified Information,Personnel Security
+PS-3(2),Personnel Screening: Formal Indoctrination,Personnel Security
+PS-3(3),Personnel Screening: Information Requiring Special Protective Measures,Personnel Security
+PS-3(4),Personnel Screening: Citizenship Requirements,Personnel Security
+PS-4,Personnel Termination,Personnel Security
+PS-4(1),Personnel Termination: Post-employment Requirements,Personnel Security
+PS-4(2),Personnel Termination: Automated Actions,Personnel Security
+PS-5,Personnel Transfer,Personnel Security
+PS-6,Access Agreements,Personnel Security
+PS-6(2),Access Agreements: Classified Information Requiring Special Protection,Personnel Security
+PS-6(3),Access Agreements: Post-employment Requirements,Personnel Security
+PS-7,External Personnel Security,Personnel Security
+PS-8,Personnel Sanctions,Personnel Security
+PS-9,Position Descriptions,Personnel Security
+PT-1,Policy and Procedures,Personally Identifiable Information Processing and Transparency
+PT-2,Authority to Process Personally Identifiable Information,Personally Identifiable Information Processing and Transparency
+PT-2(1),Authority to Process Personally Identifiable Information: Data Tagging,Personally Identifiable Information Processing and Transparency
+PT-2(2),Authority to Process Personally Identifiable Information: Automation,Personally Identifiable Information Processing and Transparency
+PT-3,Personally Identifiable Information Processing Purposes,Personally Identifiable Information Processing and Transparency
+PT-3(1),Personally Identifiable Information Processing Purposes: Data Tagging,Personally Identifiable Information Processing and Transparency
+PT-3(2),Personally Identifiable Information Processing Purposes: Automation,Personally Identifiable Information Processing and Transparency
+PT-4,Consent,Personally Identifiable Information Processing and Transparency
+PT-4(1),Consent: Tailored Consent,Personally Identifiable Information Processing and Transparency
+PT-4(2),Consent: Just-in-time Consent,Personally Identifiable Information Processing and Transparency
+PT-4(3),Consent: Revocation,Personally Identifiable Information Processing and Transparency
+PT-5,Privacy Notice,Personally Identifiable Information Processing and Transparency
+PT-5(1),Privacy Notice: Just-in-time Notice,Personally Identifiable Information Processing and Transparency
+PT-5(2),Privacy Notice: Privacy Act Statements,Personally Identifiable Information Processing and Transparency
+PT-6,System of Records Notice,Personally Identifiable Information Processing and Transparency
+PT-6(1),System of Records Notice: Routine Uses,Personally Identifiable Information Processing and Transparency
+PT-6(2),System of Records Notice: Exemption Rules,Personally Identifiable Information Processing and Transparency
+PT-7,Specific Categories of Personally Identifiable Information,Personally Identifiable Information Processing and Transparency
+PT-7(1),Specific Categories of Personally Identifiable Information: Social Security Numbers,Personally Identifiable Information Processing and Transparency
+PT-7(2),Specific Categories of Personally Identifiable Information: First Amendment Information,Personally Identifiable Information Processing and Transparency
+PT-8,Computer Matching Requirements,Personally Identifiable Information Processing and Transparency
+RA-1,Policy and Procedures,Risk Assessment
+RA-2,Security Categorization,Risk Assessment
+RA-2(1),Security Categorization: Impact-level Prioritization,Risk Assessment
+RA-3,Risk Assessment,Risk Assessment
+RA-3(1),Risk Assessment: Supply Chain Risk Assessment,Risk Assessment
+RA-3(2),Risk Assessment: Use of All-source Intelligence,Risk Assessment
+RA-3(3),Risk Assessment: Dynamic Threat Awareness,Risk Assessment
+RA-3(4),Risk Assessment: Predictive Cyber Analytics,Risk Assessment
+RA-5,Vulnerability Monitoring and Scanning,Risk Assessment
+RA-5(2),Vulnerability Monitoring and Scanning: Update Vulnerabilities to Be Scanned,Risk Assessment
+RA-5(3),Vulnerability Monitoring and Scanning: Breadth and Depth of Coverage,Risk Assessment
+RA-5(4),Vulnerability Monitoring and Scanning: Discoverable Information,Risk Assessment
+RA-5(5),Vulnerability Monitoring and Scanning: Privileged Access,Risk Assessment
+RA-5(6),Vulnerability Monitoring and Scanning: Automated Trend Analyses,Risk Assessment
+RA-5(8),Vulnerability Monitoring and Scanning: Review Historic Audit Logs,Risk Assessment
+RA-5(10),Vulnerability Monitoring and Scanning: Correlate Scanning Information,Risk Assessment
+RA-5(11),Vulnerability Monitoring and Scanning: Public Disclosure Program,Risk Assessment
+RA-6,Technical Surveillance Countermeasures Survey,Risk Assessment
+RA-7,Risk Response,Risk Assessment
+RA-8,Privacy Impact Assessments,Risk Assessment
+RA-9,Criticality Analysis,Risk Assessment
+RA-10,Threat Hunting,Risk Assessment
+SA-1,Policy and Procedures,System and Services Acquisition
+SA-2,Allocation of Resources,System and Services Acquisition
+SA-3,System Development Life Cycle,System and Services Acquisition
+SA-3(1),System Development Life Cycle: Manage Preproduction Environment,System and Services Acquisition
+SA-3(2),System Development Life Cycle: Use of Live or Operational Data,System and Services Acquisition
+SA-3(3),System Development Life Cycle: Technology Refresh,System and Services Acquisition
+SA-4,Acquisition Process,System and Services Acquisition
+SA-4(1),Acquisition Process: Functional Properties of Controls,System and Services Acquisition
+SA-4(2),Acquisition Process: Design and Implementation Information for Controls,System and Services Acquisition
+SA-4(3),"Acquisition Process: Development Methods, Techniques, and Practices",System and Services Acquisition
+SA-4(5),"Acquisition Process: System, Component, and Service Configurations",System and Services Acquisition
+SA-4(6),Acquisition Process: Use of Information Assurance Products,System and Services Acquisition
+SA-4(7),Acquisition Process: NIAP-approved Protection Profiles ,System and Services Acquisition
+SA-4(8),Acquisition Process: Continuous Monitoring Plan for Controls,System and Services Acquisition
+SA-4(9),"Acquisition Process: Functions, Ports, Protocols, and Services in Use",System and Services Acquisition
+SA-4(10),Acquisition Process: Use of Approved PIV Products,System and Services Acquisition
+SA-4(11),Acquisition Process: System of Records,System and Services Acquisition
+SA-4(12),Acquisition Process: Data Ownership,System and Services Acquisition
+SA-5,System Documentation,System and Services Acquisition
+SA-8,Security and Privacy Engineering Principles,System and Services Acquisition
+SA-8(1),Security and Privacy Engineering Principles: Clear Abstractions,System and Services Acquisition
+SA-8(2),Security and Privacy Engineering Principles: Least Common Mechanism,System and Services Acquisition
+SA-8(3),Security and Privacy Engineering Principles: Modularity and Layering,System and Services Acquisition
+SA-8(4),Security and Privacy Engineering Principles: Partially Ordered Dependencies,System and Services Acquisition
+SA-8(5),Security and Privacy Engineering Principles: Efficiently Mediated Access,System and Services Acquisition
+SA-8(6),Security and Privacy Engineering Principles: Minimized Sharing,System and Services Acquisition
+SA-8(7),Security and Privacy Engineering Principles: Reduced Complexity,System and Services Acquisition
+SA-8(8),Security and Privacy Engineering Principles: Secure Evolvability,System and Services Acquisition
+SA-8(9),Security and Privacy Engineering Principles: Trusted Components,System and Services Acquisition
+SA-8(10),Security and Privacy Engineering Principles: Hierarchical Trust,System and Services Acquisition
+SA-8(11),Security and Privacy Engineering Principles: Inverse Modification Threshold,System and Services Acquisition
+SA-8(12),Security and Privacy Engineering Principles: Hierarchical Protection,System and Services Acquisition
+SA-8(13),Security and Privacy Engineering Principles: Minimized Security Elements,System and Services Acquisition
+SA-8(14),Security and Privacy Engineering Principles: Least Privilege,System and Services Acquisition
+SA-8(15),Security and Privacy Engineering Principles: Predicate Permission,System and Services Acquisition
+SA-8(16),Security and Privacy Engineering Principles: Self-reliant Trustworthiness,System and Services Acquisition
+SA-8(17),Security and Privacy Engineering Principles: Secure Distributed Composition,System and Services Acquisition
+SA-8(18),Security and Privacy Engineering Principles: Trusted Communications Channels,System and Services Acquisition
+SA-8(19),Security and Privacy Engineering Principles: Continuous Protection,System and Services Acquisition
+SA-8(20),Security and Privacy Engineering Principles: Secure Metadata Management,System and Services Acquisition
+SA-8(21),Security and Privacy Engineering Principles: Self-analysis,System and Services Acquisition
+SA-8(22),Security and Privacy Engineering Principles: Accountability and Traceability,System and Services Acquisition
+SA-8(23),Security and Privacy Engineering Principles: Secure Defaults,System and Services Acquisition
+SA-8(24),Security and Privacy Engineering Principles: Secure Failure and Recovery,System and Services Acquisition
+SA-8(25),Security and Privacy Engineering Principles: Economic Security,System and Services Acquisition
+SA-8(26),Security and Privacy Engineering Principles: Performance Security,System and Services Acquisition
+SA-8(27),Security and Privacy Engineering Principles: Human Factored Security,System and Services Acquisition
+SA-8(28),Security and Privacy Engineering Principles: Acceptable Security,System and Services Acquisition
+SA-8(29),Security and Privacy Engineering Principles: Repeatable and Documented Procedures,System and Services Acquisition
+SA-8(30),Security and Privacy Engineering Principles: Procedural Rigor,System and Services Acquisition
+SA-8(31),Security and Privacy Engineering Principles: Secure System Modification,System and Services Acquisition
+SA-8(32),Security and Privacy Engineering Principles: Sufficient Documentation,System and Services Acquisition
+SA-8(33),Security and Privacy Engineering Principles: Minimization,System and Services Acquisition
+SA-9,External System Services,System and Services Acquisition
+SA-9(1),External System Services: Risk Assessments and Organizational Approvals,System and Services Acquisition
+SA-9(2),"External System Services: Identification of Functions, Ports, Protocols, and Services",System and Services Acquisition
+SA-9(3),External System Services: Establish and Maintain Trust Relationship with Providers,System and Services Acquisition
+SA-9(4),External System Services: Consistent Interests of Consumers and Providers,System and Services Acquisition
+SA-9(5),"External System Services: Processing, Storage, and Service Location",System and Services Acquisition
+SA-9(6),External System Services: Organization-controlled Cryptographic Keys,System and Services Acquisition
+SA-9(7),External System Services: Organization-controlled Integrity Checking,System and Services Acquisition
+SA-9(8),External System Services: Processing and Storage Location — U.S. Jurisdiction,System and Services Acquisition
+SA-10,Developer Configuration Management,System and Services Acquisition
+SA-10(1),Developer Configuration Management: Software and Firmware Integrity Verification,System and Services Acquisition
+SA-10(2),Developer Configuration Management: Alternative Configuration Management Processes,System and Services Acquisition
+SA-10(3),Developer Configuration Management: Hardware Integrity Verification,System and Services Acquisition
+SA-10(4),Developer Configuration Management: Trusted Generation,System and Services Acquisition
+SA-10(5),Developer Configuration Management: Mapping Integrity for Version Control,System and Services Acquisition
+SA-10(6),Developer Configuration Management: Trusted Distribution,System and Services Acquisition
+SA-10(7),Developer Configuration Management: Security and Privacy Representatives,System and Services Acquisition
+SA-11,Developer Testing and Evaluation,System and Services Acquisition
+SA-11(1),Developer Testing and Evaluation: Static Code Analysis,System and Services Acquisition
+SA-11(2),Developer Testing and Evaluation: Threat Modeling and Vulnerability Analyses,System and Services Acquisition
+SA-11(3),Developer Testing and Evaluation: Independent Verification of Assessment Plans and Evidence,System and Services Acquisition
+SA-11(4),Developer Testing and Evaluation: Manual Code Reviews,System and Services Acquisition
+SA-11(5),Developer Testing and Evaluation: Penetration Testing,System and Services Acquisition
+SA-11(6),Developer Testing and Evaluation: Attack Surface Reviews,System and Services Acquisition
+SA-11(7),Developer Testing and Evaluation: Verify Scope of Testing and Evaluation,System and Services Acquisition
+SA-11(8),Developer Testing and Evaluation: Dynamic Code Analysis,System and Services Acquisition
+SA-11(9),Developer Testing and Evaluation: Interactive Application Security Testing,System and Services Acquisition
+SA-15,"Development Process, Standards, and Tools",System and Services Acquisition
+SA-15(1),"Development Process, Standards, and Tools: Quality Metrics",System and Services Acquisition
+SA-15(2),"Development Process, Standards, and Tools: Security and Privacy Tracking Tools",System and Services Acquisition
+SA-15(3),"Development Process, Standards, and Tools: Criticality Analysis",System and Services Acquisition
+SA-15(5),"Development Process, Standards, and Tools: Attack Surface Reduction",System and Services Acquisition
+SA-15(6),"Development Process, Standards, and Tools: Continuous Improvement",System and Services Acquisition
+SA-15(7),"Development Process, Standards, and Tools: Automated Vulnerability Analysis",System and Services Acquisition
+SA-15(8),"Development Process, Standards, and Tools: Reuse of Threat and Vulnerability Information",System and Services Acquisition
+SA-15(10),"Development Process, Standards, and Tools: Incident Response Plan",System and Services Acquisition
+SA-15(11),"Development Process, Standards, and Tools: Archive System or Component",System and Services Acquisition
+SA-15(12),"Development Process, Standards, and Tools: Minimize Personally Identifiable Information",System and Services Acquisition
+SA-15(13),"Development Process, Standards, and Tools: Logging Syntax",System and Services Acquisition
+SA-16,Developer-provided Training,System and Services Acquisition
+SA-17,Developer Security and Privacy Architecture and Design,System and Services Acquisition
+SA-17(1),Developer Security and Privacy Architecture and Design: Formal Policy Model,System and Services Acquisition
+SA-17(2),Developer Security and Privacy Architecture and Design: Security-relevant Components,System and Services Acquisition
+SA-17(3),Developer Security and Privacy Architecture and Design: Formal Correspondence,System and Services Acquisition
+SA-17(4),Developer Security and Privacy Architecture and Design: Informal Correspondence,System and Services Acquisition
+SA-17(5),Developer Security and Privacy Architecture and Design: Conceptually Simple Design,System and Services Acquisition
+SA-17(6),Developer Security and Privacy Architecture and Design: Structure for Testing,System and Services Acquisition
+SA-17(7),Developer Security and Privacy Architecture and Design: Structure for Least Privilege,System and Services Acquisition
+SA-17(8),Developer Security and Privacy Architecture and Design: Orchestration,System and Services Acquisition
+SA-17(9),Developer Security and Privacy Architecture and Design: Design Diversity,System and Services Acquisition
+SA-20,Customized Development of Critical Components,System and Services Acquisition
+SA-21,Developer Screening,System and Services Acquisition
+SA-22,Unsupported System Components,System and Services Acquisition
+SA-23,Specialization,System and Services Acquisition
+SA-24,Design For Cyber Resiliency,System and Services Acquisition
+SC-1,Policy and Procedures,System and Communications Protection
+SC-2,Separation of System and User Functionality,System and Communications Protection
+SC-2(1),Separation of System and User Functionality: Interfaces for Non-privileged Users,System and Communications Protection
+SC-2(2),Separation of System and User Functionality: Disassociability,System and Communications Protection
+SC-3,Security Function Isolation,System and Communications Protection
+SC-3(1),Security Function Isolation: Hardware Separation,System and Communications Protection
+SC-3(2),Security Function Isolation: Access and Flow Control Functions,System and Communications Protection
+SC-3(3),Security Function Isolation: Minimize Nonsecurity Functionality,System and Communications Protection
+SC-3(4),Security Function Isolation: Module Coupling and Cohesiveness,System and Communications Protection
+SC-3(5),Security Function Isolation: Layered Structures,System and Communications Protection
+SC-4,Information in Shared System Resources,System and Communications Protection
+SC-4(2),Information in Shared System Resources: Multilevel or Periods Processing,System and Communications Protection
+SC-5,Denial-of-service Protection,System and Communications Protection
+SC-5(1),Denial-of-service Protection: Restrict Ability to Attack Other Systems,System and Communications Protection
+SC-5(2),"Denial-of-service Protection: Capacity, Bandwidth, and Redundancy",System and Communications Protection
+SC-5(3),Denial-of-service Protection: Detection and Monitoring,System and Communications Protection
+SC-6,Resource Availability,System and Communications Protection
+SC-7,Boundary Protection,System and Communications Protection
+SC-7(3),Boundary Protection: Access Points,System and Communications Protection
+SC-7(4),Boundary Protection: External Telecommunications Services,System and Communications Protection
+SC-7(5),Boundary Protection: Deny by Default — Allow by Exception,System and Communications Protection
+SC-7(7),Boundary Protection: Split Tunneling for Remote Devices,System and Communications Protection
+SC-7(8),Boundary Protection: Route Traffic to Authenticated Proxy Servers,System and Communications Protection
+SC-7(9),Boundary Protection: Restrict Threatening Outgoing Communications Traffic,System and Communications Protection
+SC-7(10),Boundary Protection: Prevent Exfiltration,System and Communications Protection
+SC-7(11),Boundary Protection: Restrict Incoming Communications Traffic,System and Communications Protection
+SC-7(12),Boundary Protection: Host-based Protection,System and Communications Protection
+SC-7(13),"Boundary Protection: Isolation of Security Tools, Mechanisms, and Support Components",System and Communications Protection
+SC-7(14),Boundary Protection: Protect Against Unauthorized Physical Connections,System and Communications Protection
+SC-7(15),Boundary Protection: Networked Privileged Accesses,System and Communications Protection
+SC-7(16),Boundary Protection: Prevent Discovery of System Components,System and Communications Protection
+SC-7(17),Boundary Protection: Automated Enforcement of Protocol Formats,System and Communications Protection
+SC-7(18),Boundary Protection: Fail Secure,System and Communications Protection
+SC-7(19),Boundary Protection: Block Communication from Non-organizationally Configured Hosts,System and Communications Protection
+SC-7(20),Boundary Protection: Dynamic Isolation and Segregation,System and Communications Protection
+SC-7(21),Boundary Protection: Isolation of System Components,System and Communications Protection
+SC-7(22),Boundary Protection: Separate Subnets for Connecting to Different Security Domains,System and Communications Protection
+SC-7(23),Boundary Protection: Disable Sender Feedback on Protocol Validation Failure,System and Communications Protection
+SC-7(24),Boundary Protection: Personally Identifiable Information,System and Communications Protection
+SC-7(25),Boundary Protection: Unclassified National Security System Connections,System and Communications Protection
+SC-7(26),Boundary Protection: Classified National Security System Connections,System and Communications Protection
+SC-7(27),Boundary Protection: Unclassified Non-national Security System Connections,System and Communications Protection
+SC-7(28),Boundary Protection: Connections to Public Networks,System and Communications Protection
+SC-7(29),Boundary Protection: Separate Subnets to Isolate Functions,System and Communications Protection
+SC-8,Transmission Confidentiality and Integrity,System and Communications Protection
+SC-8(1),Transmission Confidentiality and Integrity: Cryptographic Protection,System and Communications Protection
+SC-8(2),Transmission Confidentiality and Integrity: Pre- and Post-transmission Handling,System and Communications Protection
+SC-8(3),Transmission Confidentiality and Integrity: Cryptographic Protection for Message Externals,System and Communications Protection
+SC-8(4),Transmission Confidentiality and Integrity: Conceal or Randomize Communications,System and Communications Protection
+SC-8(5),Transmission Confidentiality and Integrity: Protected Distribution System,System and Communications Protection
+SC-10,Network Disconnect,System and Communications Protection
+SC-11,Trusted Path,System and Communications Protection
+SC-11(1),Trusted Path: Irrefutable Communications Path,System and Communications Protection
+SC-12,Cryptographic Key Establishment and Management,System and Communications Protection
+SC-12(1),Cryptographic Key Establishment and Management: Availability,System and Communications Protection
+SC-12(2),Cryptographic Key Establishment and Management: Symmetric Keys,System and Communications Protection
+SC-12(3),Cryptographic Key Establishment and Management: Asymmetric Keys,System and Communications Protection
+SC-12(6),Cryptographic Key Establishment and Management: Physical Control of Keys,System and Communications Protection
+SC-13,Cryptographic Protection,System and Communications Protection
+SC-15,Collaborative Computing Devices and Applications,System and Communications Protection
+SC-15(1),Collaborative Computing Devices and Applications: Physical or Logical Disconnect,System and Communications Protection
+SC-15(3),Collaborative Computing Devices and Applications: Disabling and Removal in Secure Work Areas,System and Communications Protection
+SC-15(4),Collaborative Computing Devices and Applications: Explicitly Indicate Current Participants,System and Communications Protection
+SC-16,Transmission of Security and Privacy Attributes,System and Communications Protection
+SC-16(1),Transmission of Security and Privacy Attributes: Integrity Verification,System and Communications Protection
+SC-16(2),Transmission of Security and Privacy Attributes: Anti-spoofing Mechanisms,System and Communications Protection
+SC-16(3),Transmission of Security and Privacy Attributes: Cryptographic Binding,System and Communications Protection
+SC-17,Public Key Infrastructure Certificates,System and Communications Protection
+SC-18,Mobile Code,System and Communications Protection
+SC-18(1),Mobile Code: Identify Unacceptable Code and Take Corrective Actions,System and Communications Protection
+SC-18(2),"Mobile Code: Acquisition, Development, and Use",System and Communications Protection
+SC-18(3),Mobile Code: Prevent Downloading and Execution,System and Communications Protection
+SC-18(4),Mobile Code: Prevent Automatic Execution,System and Communications Protection
+SC-18(5),Mobile Code: Allow Execution Only in Confined Environments,System and Communications Protection
+SC-20,Secure Name/Address Resolution Service (Authoritative Source),System and Communications Protection
+SC-20(2),Secure Name/Address Resolution Service (Authoritative Source): Data Origin and Integrity,System and Communications Protection
+SC-21,Secure Name/Address Resolution Service (Recursive or Caching Resolver),System and Communications Protection
+SC-22,Architecture and Provisioning for Name/Address Resolution Service,System and Communications Protection
+SC-23,Session Authenticity,System and Communications Protection
+SC-23(1),Session Authenticity: Invalidate Session Identifiers at Logout,System and Communications Protection
+SC-23(3),Session Authenticity: Unique System-generated Session Identifiers,System and Communications Protection
+SC-23(5),Session Authenticity: Allowed Certificate Authorities,System and Communications Protection
+SC-24,Fail in Known State,System and Communications Protection
+SC-25,Thin Nodes,System and Communications Protection
+SC-26,Decoys,System and Communications Protection
+SC-27,Platform-independent Applications,System and Communications Protection
+SC-28,Protection of Information at Rest,System and Communications Protection
+SC-28(1),Protection of Information at Rest: Cryptographic Protection,System and Communications Protection
+SC-28(2),Protection of Information at Rest: Offline Storage,System and Communications Protection
+SC-28(3),Protection of Information at Rest: Cryptographic Keys,System and Communications Protection
+SC-29,Heterogeneity,System and Communications Protection
+SC-29(1),Heterogeneity: Virtualization Techniques,System and Communications Protection
+SC-30,Concealment and Misdirection,System and Communications Protection
+SC-30(2),Concealment and Misdirection: Randomness,System and Communications Protection
+SC-30(3),Concealment and Misdirection: Change Processing and Storage Locations,System and Communications Protection
+SC-30(4),Concealment and Misdirection: Misleading Information,System and Communications Protection
+SC-30(5),Concealment and Misdirection: Concealment of System Components,System and Communications Protection
+SC-31,Covert Channel Analysis,System and Communications Protection
+SC-31(1),Covert Channel Analysis: Test Covert Channels for Exploitability,System and Communications Protection
+SC-31(2),Covert Channel Analysis: Maximum Bandwidth,System and Communications Protection
+SC-31(3),Covert Channel Analysis: Measure Bandwidth in Operational Environments,System and Communications Protection
+SC-32,System Partitioning,System and Communications Protection
+SC-32(1),System Partitioning: Separate Physical Domains for Privileged Functions,System and Communications Protection
+SC-34,Non-modifiable Executable Programs,System and Communications Protection
+SC-34(1),Non-modifiable Executable Programs: No Writable Storage,System and Communications Protection
+SC-34(2),Non-modifiable Executable Programs: Integrity Protection on Read-only Media,System and Communications Protection
+SC-35,External Malicious Code Identification,System and Communications Protection
+SC-36,Distributed Processing and Storage,System and Communications Protection
+SC-36(1),Distributed Processing and Storage: Polling Techniques,System and Communications Protection
+SC-36(2),Distributed Processing and Storage: Synchronization,System and Communications Protection
+SC-37,Out-of-band Channels,System and Communications Protection
+SC-37(1),Out-of-band Channels: Ensure Delivery and Transmission,System and Communications Protection
+SC-38,Operations Security,System and Communications Protection
+SC-39,Process Isolation,System and Communications Protection
+SC-39(1),Process Isolation: Hardware Separation,System and Communications Protection
+SC-39(2),Process Isolation: Separate Execution Domain Per Thread,System and Communications Protection
+SC-40,Wireless Link Protection,System and Communications Protection
+SC-40(1),Wireless Link Protection: Electromagnetic Interference,System and Communications Protection
+SC-40(2),Wireless Link Protection: Reduce Detection Potential,System and Communications Protection
+SC-40(3),Wireless Link Protection: Imitative or Manipulative Communications Deception,System and Communications Protection
+SC-40(4),Wireless Link Protection: Signal Parameter Identification,System and Communications Protection
+SC-41,Port and I/O Device Access,System and Communications Protection
+SC-42,Sensor Capability and Data,System and Communications Protection
+SC-42(1),Sensor Capability and Data: Reporting to Authorized Individuals or Roles,System and Communications Protection
+SC-42(2),Sensor Capability and Data: Authorized Use,System and Communications Protection
+SC-42(4),Sensor Capability and Data: Notice of Collection,System and Communications Protection
+SC-42(5),Sensor Capability and Data: Collection Minimization,System and Communications Protection
+SC-43,Usage Restrictions,System and Communications Protection
+SC-44,Detonation Chambers,System and Communications Protection
+SC-45,System Time Synchronization,System and Communications Protection
+SC-45(1),System Time Synchronization: Synchronization with Authoritative Time Source,System and Communications Protection
+SC-45(2),System Time Synchronization: Secondary Authoritative Time Source,System and Communications Protection
+SC-46,Cross Domain Policy Enforcement,System and Communications Protection
+SC-47,Alternate Communications Paths,System and Communications Protection
+SC-48,Sensor Relocation,System and Communications Protection
+SC-48(1),Sensor Relocation: Dynamic Relocation of Sensors or Monitoring Capabilities,System and Communications Protection
+SC-49,Hardware-enforced Separation and Policy Enforcement,System and Communications Protection
+SC-50,Software-enforced Separation and Policy Enforcement,System and Communications Protection
+SC-51,Hardware-based Protection,System and Communications Protection
+SI-1,Policy and Procedures,System and Information Integrity
+SI-2,Flaw Remediation,System and Information Integrity
+SI-2(2),Flaw Remediation: Automated Flaw Remediation Status,System and Information Integrity
+SI-2(3),Flaw Remediation: Time to Remediate Flaws and Benchmarks for Corrective Actions,System and Information Integrity
+SI-2(4),Flaw Remediation: Automated Patch Management Tools,System and Information Integrity
+SI-2(5),Flaw Remediation: Automatic Software and Firmware Updates,System and Information Integrity
+SI-2(6),Flaw Remediation: Removal of Previous Versions of Software and Firmware,System and Information Integrity
+SI-2(7),Flaw Remediation: Root Cause Analysis,System and Information Integrity
+SI-3,Malicious Code Protection,System and Information Integrity
+SI-3(4),Malicious Code Protection: Updates Only by Privileged Users,System and Information Integrity
+SI-3(6),Malicious Code Protection: Testing and Verification,System and Information Integrity
+SI-3(8),Malicious Code Protection: Detect Unauthorized Commands,System and Information Integrity
+SI-3(10),Malicious Code Protection: Malicious Code Analysis,System and Information Integrity
+SI-4,System Monitoring,System and Information Integrity
+SI-4(1),System Monitoring: System-wide Intrusion Detection System,System and Information Integrity
+SI-4(2),System Monitoring: Automated Tools and Mechanisms for Real-time Analysis,System and Information Integrity
+SI-4(3),System Monitoring: Automated Tool and Mechanism Integration,System and Information Integrity
+SI-4(4),System Monitoring: Inbound and Outbound Communications Traffic,System and Information Integrity
+SI-4(5),System Monitoring: System-generated Alerts,System and Information Integrity
+SI-4(7),System Monitoring: Automated Response to Suspicious Events,System and Information Integrity
+SI-4(9),System Monitoring: Testing of Monitoring Tools and Mechanisms,System and Information Integrity
+SI-4(10),System Monitoring: Visibility of Encrypted Communications,System and Information Integrity
+SI-4(11),System Monitoring: Analyze Communications Traffic Anomalies,System and Information Integrity
+SI-4(12),System Monitoring: Automated Organization-generated Alerts,System and Information Integrity
+SI-4(13),System Monitoring: Analyze Traffic and Event Patterns,System and Information Integrity
+SI-4(14),System Monitoring: Wireless Intrusion Detection,System and Information Integrity
+SI-4(15),System Monitoring: Wireless to Wireline Communications,System and Information Integrity
+SI-4(16),System Monitoring: Correlate Monitoring Information,System and Information Integrity
+SI-4(17),System Monitoring: Integrated Situational Awareness,System and Information Integrity
+SI-4(18),System Monitoring: Analyze Traffic and Covert Exfiltration,System and Information Integrity
+SI-4(19),System Monitoring: Risk for Individuals,System and Information Integrity
+SI-4(20),System Monitoring: Privileged Users,System and Information Integrity
+SI-4(21),System Monitoring: Probationary Periods,System and Information Integrity
+SI-4(22),System Monitoring: Unauthorized Network Services,System and Information Integrity
+SI-4(23),System Monitoring: Host-based Devices,System and Information Integrity
+SI-4(24),System Monitoring: Indicators of Compromise,System and Information Integrity
+SI-4(25),System Monitoring: Optimize Network Traffic Analysis,System and Information Integrity
+SI-5,"Security Alerts, Advisories, and Directives",System and Information Integrity
+SI-5(1),"Security Alerts, Advisories, and Directives: Automated Alerts and Advisories",System and Information Integrity
+SI-6,Security and Privacy Function Verification,System and Information Integrity
+SI-6(2),Security and Privacy Function Verification: Automation Support for Distributed Testing,System and Information Integrity
+SI-6(3),Security and Privacy Function Verification: Report Verification Results,System and Information Integrity
+SI-7,"Software, Firmware, and Information Integrity",System and Information Integrity
+SI-7(1),"Software, Firmware, and Information Integrity: Integrity Checks",System and Information Integrity
+SI-7(2),"Software, Firmware, and Information Integrity: Automated Notifications of Integrity Violations",System and Information Integrity
+SI-7(3),"Software, Firmware, and Information Integrity: Centrally Managed Integrity Tools",System and Information Integrity
+SI-7(5),"Software, Firmware, and Information Integrity: Automated Response to Integrity Violations",System and Information Integrity
+SI-7(6),"Software, Firmware, and Information Integrity: Cryptographic Protection",System and Information Integrity
+SI-7(7),"Software, Firmware, and Information Integrity: Integration of Detection and Response",System and Information Integrity
+SI-7(8),"Software, Firmware, and Information Integrity: Auditing Capability for Significant Events",System and Information Integrity
+SI-7(9),"Software, Firmware, and Information Integrity: Verify Boot Process",System and Information Integrity
+SI-7(10),"Software, Firmware, and Information Integrity: Protection of Boot Firmware",System and Information Integrity
+SI-7(12),"Software, Firmware, and Information Integrity: Integrity Verification",System and Information Integrity
+SI-7(15),"Software, Firmware, and Information Integrity: Code Authentication",System and Information Integrity
+SI-7(16),"Software, Firmware, and Information Integrity: Time Limit on Process Execution Without Supervision",System and Information Integrity
+SI-7(17),"Software, Firmware, and Information Integrity: Runtime Application Self-protection",System and Information Integrity
+SI-8,Spam Protection,System and Information Integrity
+SI-8(2),Spam Protection: Automatic Updates,System and Information Integrity
+SI-8(3),Spam Protection: Continuous Learning Capability,System and Information Integrity
+SI-10,Information Input Validation,System and Information Integrity
+SI-10(1),Information Input Validation: Manual Override Capability,System and Information Integrity
+SI-10(2),Information Input Validation: Review and Resolve Errors,System and Information Integrity
+SI-10(3),Information Input Validation: Predictable Behavior,System and Information Integrity
+SI-10(4),Information Input Validation: Timing Interactions,System and Information Integrity
+SI-10(5),Information Input Validation: Restrict Inputs to Trusted Sources and Approved Formats,System and Information Integrity
+SI-10(6),Information Input Validation: Injection Prevention,System and Information Integrity
+SI-11,Error Handling,System and Information Integrity
+SI-12,Information Management and Retention,System and Information Integrity
+SI-12(1),Information Management and Retention: Limit Personally Identifiable Information Elements,System and Information Integrity
+SI-12(2),"Information Management and Retention: Minimize Personally Identifiable Information in Testing, Training, and Research",System and Information Integrity
+SI-12(3),Information Management and Retention: Information Disposal,System and Information Integrity
+SI-13,Predictable Failure Prevention,System and Information Integrity
+SI-13(1),Predictable Failure Prevention: Transferring Component Responsibilities,System and Information Integrity
+SI-13(3),Predictable Failure Prevention: Manual Transfer Between Components,System and Information Integrity
+SI-13(4),Predictable Failure Prevention: Standby Component Installation and Notification,System and Information Integrity
+SI-13(5),Predictable Failure Prevention: Failover Capability,System and Information Integrity
+SI-14,Non-persistence,System and Information Integrity
+SI-14(1),Non-persistence: Refresh from Trusted Sources,System and Information Integrity
+SI-14(2),Non-persistence: Non-persistent Information,System and Information Integrity
+SI-14(3),Non-persistence: Non-persistent Connectivity,System and Information Integrity
+SI-15,Information Output Filtering,System and Information Integrity
+SI-16,Memory Protection,System and Information Integrity
+SI-17,Fail-safe Procedures,System and Information Integrity
+SI-18,Personally Identifiable Information Quality Operations,System and Information Integrity
+SI-18(1),Personally Identifiable Information Quality Operations: Automation Support,System and Information Integrity
+SI-18(2),Personally Identifiable Information Quality Operations: Data Tags,System and Information Integrity
+SI-18(3),Personally Identifiable Information Quality Operations: Collection,System and Information Integrity
+SI-18(4),Personally Identifiable Information Quality Operations: Individual Requests,System and Information Integrity
+SI-18(5),Personally Identifiable Information Quality Operations: Notice of Correction or Deletion,System and Information Integrity
+SI-19,De-identification,System and Information Integrity
+SI-19(1),De-identification: Collection,System and Information Integrity
+SI-19(2),De-identification: Archiving,System and Information Integrity
+SI-19(3),De-identification: Release,System and Information Integrity
+SI-19(4),"De-identification: Removal, Masking, Encryption, Hashing, or Replacement of Direct Identifiers",System and Information Integrity
+SI-19(5),De-identification: Statistical Disclosure Control,System and Information Integrity
+SI-19(6),De-identification: Differential Privacy,System and Information Integrity
+SI-19(7),De-identification: Validated Algorithms and Software,System and Information Integrity
+SI-19(8),De-identification: Motivated Intruder,System and Information Integrity
+SI-20,Tainting,System and Information Integrity
+SI-21,Information Refresh,System and Information Integrity
+SI-22,Information Diversity,System and Information Integrity
+SI-23,Information Fragmentation,System and Information Integrity
+SR-1,Policy and Procedures,Supply Chain Risk Management
+SR-2,Supply Chain Risk Management Plan,Supply Chain Risk Management
+SR-2(1),Supply Chain Risk Management Plan: Establish SCRM Team,Supply Chain Risk Management
+SR-3,Supply Chain Controls and Processes,Supply Chain Risk Management
+SR-3(1),Supply Chain Controls and Processes: Diverse Supply Base,Supply Chain Risk Management
+SR-3(2),Supply Chain Controls and Processes: Limitation of Harm,Supply Chain Risk Management
+SR-3(3),Supply Chain Controls and Processes: Sub-tier Flow Down,Supply Chain Risk Management
+SR-4,Provenance,Supply Chain Risk Management
+SR-4(1),Provenance: Identity,Supply Chain Risk Management
+SR-4(2),Provenance: Track and Trace,Supply Chain Risk Management
+SR-4(3),Provenance: Validate as Genuine and Not Altered,Supply Chain Risk Management
+SR-4(4),Provenance: Supply Chain Integrity — Pedigree,Supply Chain Risk Management
+SR-5,"Acquisition Strategies, Tools, and Methods",Supply Chain Risk Management
+SR-5(1),"Acquisition Strategies, Tools, and Methods: Adequate Supply",Supply Chain Risk Management
+SR-5(2),"Acquisition Strategies, Tools, and Methods: Assessments Prior to Selection, Acceptance, Modification, or Update",Supply Chain Risk Management
+SR-6,Supplier Assessments and Reviews,Supply Chain Risk Management
+SR-6(1),Supplier Assessments and Reviews: Testing and Analysis,Supply Chain Risk Management
+SR-7,Supply Chain Operations Security,Supply Chain Risk Management
+SR-8,Notification Agreements,Supply Chain Risk Management
+SR-9,Tamper Resistance and Detection,Supply Chain Risk Management
+SR-9(1),Tamper Resistance and Detection: Multiple Stages of System Development Life Cycle,Supply Chain Risk Management
+SR-10,Inspection of Systems or Components,Supply Chain Risk Management
+SR-11,Component Authenticity,Supply Chain Risk Management
+SR-11(1),Component Authenticity: Anti-counterfeit Training,Supply Chain Risk Management
+SR-11(2),Component Authenticity: Configuration Control for Component Service and Repair,Supply Chain Risk Management
+SR-11(3),Component Authenticity: Anti-counterfeit Scanning,Supply Chain Risk Management
+SR-12,Component Disposal,Supply Chain Risk Management
