@@ -129,7 +129,7 @@ def build_ai_review():
         rows = review[review["function"] == function]
         b += [("h2", f"{function}: {question}"),
               ("table", rows[["subcategory_id", "question", "answer", "status", "next_step"]].rename(columns={
-                  "subcategory_id": "ID", "question": "Question", "answer": "Answer", "status": "Status", "next_step": "Next step"}))]
+                  "subcategory_id": "Framework ID", "question": "Question", "answer": "Answer", "status": "Status", "next_step": "Next step"}))]
     b += [
         ("p", "Questions and answers are in my own words. The IDs point to the matching parts of the framework."),
         ("h1", "Which version of the framework?"),

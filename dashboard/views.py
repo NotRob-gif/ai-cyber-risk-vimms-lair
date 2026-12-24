@@ -545,21 +545,21 @@ def _build_exports(status_items):
 
 def reports():
     st.title("Reports")
-    st.markdown("The full risk assessment, built from the same data as this dashboard. It uses the statuses in the fix tracker.")
+    st.markdown("The risk assessment and the AI oversight review, built from the same data as this dashboard. The assessment uses the statuses in the fix tracker.")
     word, web, text, bundle, ai_word = _build_exports(tuple(sorted(current_status().items())))
     word_type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
     for column, (label, note, data, name, kind) in zip(st.columns(5), [
-        ("Risk assessment, Word", "Best for sending or editing", word, "risk-assessment.docx", word_type),
-        ("AI review, Word", "The oversight review of both models", ai_word, "ai-review.docx", word_type),
-        ("Risk assessment, web page", "Opens anywhere. Print it to make a PDF", web, "risk-assessment.html", "text/html"),
-        ("Risk assessment, text", "Markdown for GitHub", text, "risk-assessment.md", "text/markdown"),
-        ("All registers (CSV)", "Opens in Excel", bundle, "registers.zip", "application/zip"),
+        ("Assessment (Word)", "Send it or edit it", word, "risk-assessment.docx", word_type),
+        ("Assessment (web)", "Print it for a PDF", web, "risk-assessment.html", "text/html"),
+        ("Assessment (text)", "Markdown", text, "risk-assessment.md", "text/markdown"),
+        ("AI review (Word)", "Covers both models", ai_word, "ai-review.docx", word_type),
+        ("Registers (CSV)", "Open them in Excel", bundle, "registers.zip", "application/zip"),
     ]):
         with column.container(border=True):
             st.markdown(f"**{label}**")
             st.caption(note)
             st.download_button("Download", data, name, kind, key=f"download_{name}", icon=":material/download:", on_click="ignore")
     st.subheader("Preview")
-    st.caption("The first two sections.")
+    st.caption("The first two sections of the assessment.")
     with st.container(border=True, height=520):
         st.markdown(text.split("## 3.")[0])

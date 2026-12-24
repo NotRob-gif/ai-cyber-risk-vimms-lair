@@ -88,7 +88,7 @@ Any administrator can do it without asking. The rules and the ticket check keep 
 
 ### Govern: Who is responsible, and what are the rules?
 
-| ID | Question | Answer | Status | Next step |
+| Framework ID | Question | Answer | Status | Next step |
 |---|---|---|---|---|
 | GOVERN 1.1 | Do we know which laws and rules apply? | The prototype has no personal data. A live version would log staff logins and locations, so privacy and workplace rules would apply. | Partly | Get a privacy review before using real logs |
 | GOVERN 1.4 | Are the rules for using the model written down? | Yes. It may raise an alert. It may not block, delete, or lock anything. | Done | Review the rule whenever the model gets a new job |
@@ -101,7 +101,7 @@ Any administrator can do it without asking. The rules and the ticket check keep 
 
 ### Map: What is it for, and who could it affect?
 
-| ID | Question | Answer | Status | Next step |
+| Framework ID | Question | Answer | Status | Next step |
 |---|---|---|---|---|
 | MAP 1.1 | Is the purpose clear? | Yes. A second line of alerts about changes to a download site. It is not for judging people. | Done | Refuse new uses until this review is repeated |
 | MAP 1.5 | How much risk are we willing to take with it? | The model gets the same alert budget as the rules, so it cannot swamp the reviewers. | Done | Ask reviewers whether the budget is realistic |
@@ -113,7 +113,7 @@ Any administrator can do it without asking. The rules and the ticket check keep 
 
 ### Measure: How well does it work, and how do we know?
 
-| ID | Question | Answer | Status | Next step |
+| Framework ID | Question | Answer | Status | Next step |
 |---|---|---|---|---|
 | MEASURE 1.1 | Are we measuring the right things? | Yes. Missed attacks, false alarms, and workload, not just one score. | Done | Add the time from change to alert in a live pilot |
 | MEASURE 2.1 | Are the tests documented? | Yes. Data, code, settings, and results are all in the project. | Done | Keep results for every new version |
@@ -128,7 +128,7 @@ Any administrator can do it without asking. The rules and the ticket check keep 
 
 ### Manage: What do we do about the problems?
 
-| ID | Question | Answer | Status | Next step |
+| Framework ID | Question | Answer | Status | Next step |
 |---|---|---|---|---|
 | MANAGE 1.1 | Should it be used at all? | Not as the main control. The page reader is worth a pilot. The change model is not, because plain rules did as well. | Done | Decide again after the 90-day trial |
 | MANAGE 2.1 | Is there a simpler way? | Yes, and it comes first: tickets, rules, and signed file lists. | Done | Finish those before any pilot |

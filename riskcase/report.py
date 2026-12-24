@@ -350,7 +350,9 @@ def to_word(blocks):
     wide = {"What happened": 4, "Meaning": 6, "Decision": 6, "Risk": 3.5, "Action": 3.5, "Done when": 3.5, "Why": 3.5,
             "NIST wording": 5, "NIST title": 2.5, "What it means here": 3, "Source": 6, "Measure": 4, "Risks": 1.3, "Owner": 1.6,
             "Detector": 2, "When (UTC)": 1.6, "Sources": 1.2, "Evidence": 1.5, "Status": 1.4, "Published": 1.4, "Kind": 1.4,
-            "Today": 0.8, "Target": 0.8, "Score": 0.8, "ID": 0.8}
+            "Today": 0.8, "Target": 0.8, "Score": 0.8, "ID": 0.8,
+            "Framework ID": 1.4, "Question": 2.6, "Answer": 4.5, "Next step": 2.6, "What to check": 2, "Warning line": 2.2, "What to do": 3,
+            "Job": 3, "Who it would be": 2}
 
     document = Document()
     document.settings.element.find(qn("w:zoom")).set(qn("w:percent"), "100")

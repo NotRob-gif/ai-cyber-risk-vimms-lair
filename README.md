@@ -116,6 +116,8 @@ No live website was tested, and no malware was downloaded, run, or rebuilt.
 
 The facts about the attack come from [Censys](https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/), the site owner's and moderators' posts on the [Vimm's Lair message board](https://vimm.net/bbs/?Board=1), and [StepSecurity](https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines). The standards are NIST [CSF 2.0](https://www.nist.gov/cyberframework), [SP 800-30](https://csrc.nist.gov/pubs/sp/800/30/r1/final), [SP 800-53](https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final), [SP 800-61 Rev. 3](https://csrc.nist.gov/pubs/sp/800/61/r3/final), and the [AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework). All 29 sources, with dates and what each was used for, are in [`sources.csv`](data/incident/sources.csv).
 
+**Be careful:** the links to Vimm's Lair go to its message board only. Do not download anything from the site until the owner says it is safe.
+
 ## Made by
 
 Jacob Borton

@@ -100,6 +100,7 @@ The first two would likely have stopped this attack. The third one catches the a
 
 ### For people who download files
 
+- Do not download anything from Vimm's Lair until the owner says it is safe. The links in this project go to its message board only.
 - Turn on file name extensions in Windows. A game file should never end in `.exe`, or be a program pretending to be a `.zip`.
 - Compare the file's hash with a list that does not come from the same website.
 - If you ran a download from Vimm's Lair between 2:15 PM Central on December 21 and 3:30 PM Central on December 22, follow the [moderator's advice](https://vimm.net/bbs/?Post=40775): disconnect the PC, back up what you need, change your passwords, and reinstall Windows. Change the passwords from a different device. [vimm-check](https://github.com/NotRob-gif/vimm-check) looks for known traces, but a clean result is not proof.
