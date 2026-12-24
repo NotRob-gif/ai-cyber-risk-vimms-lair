@@ -120,4 +120,4 @@ The facts about the attack come from [Censys](https://censys.com/blog/agentic-of
 
 **Be careful:** the links to Vimm's Lair go to its message board only. Do not download anything from the site until the owner says it is safe.
 
-Made by Jacob Borton with assistance from Claude.
+**Author:** Jacob Borton | **AI tools:** Claude

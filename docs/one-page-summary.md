@@ -50,4 +50,4 @@ This uses public sources only. The owner has not said how the attacker got in, s
 
 **Methods:** NIST SP 800-30, SP 800-53, SP 800-61 Rev. 3, CSF 2.0, and AI RMF 1.0. The [full assessment](grc-assessment.md) has the details.
 
-Made by Jacob Borton with assistance from Claude.
+Author: Jacob Borton | AI tools: Claude

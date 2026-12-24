@@ -23,7 +23,7 @@ LABEL = (
     "This is not an audit, and nobody at Vimm's Lair has reviewed it."
 )
 AUTHOR = "Jacob Borton"
-CREDIT = "Made by Jacob Borton with assistance from Claude."
+CREDIT = "Author: Jacob Borton | AI tools: Claude"
 
 
 # ---------------------------------------------------------------------------
