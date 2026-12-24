@@ -25,6 +25,8 @@ Extracted from the machine-readable catalogs NIST publishes at [usnistgov/oscal-
 - `sp800-53-controls.csv`: SP 800-53 Rev. 5, Release 5.2.0. 1,014 active controls and enhancements.
 - `csf-2.0-subcategories.csv`: CSF 2.0. 106 subcategories.
 
+`ai-rmf-1.0-ids.csv` holds the 72 subcategory IDs of the [AI Risk Management Framework 1.0](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/), IDs only.
+
 The tests compare every control and subcategory used in this project with these lists.
 
 ## Synthetic records

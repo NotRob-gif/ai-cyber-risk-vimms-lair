@@ -1,4 +1,4 @@
-"""Builds the GRC assessment report from the registers and the experiment results.
+"""Builds the risk assessment and the AI review from the registers and the experiment results.
 
     python -m riskcase.report
 
@@ -459,13 +459,17 @@ def to_word(blocks):
 
 
 def main():
+    from riskcase.ai_review import build_ai_review
+
     blocks = build_report()
-    (settings.ROOT / "docs" / "grc-assessment.md").write_text(to_markdown(blocks), encoding="utf-8", newline="\n")
+    docs = settings.ROOT / "docs"
+    (docs / "grc-assessment.md").write_text(to_markdown(blocks), encoding="utf-8", newline="\n")
+    (docs / "ai-governance.md").write_text(to_markdown(build_ai_review()), encoding="utf-8", newline="\n")
     exports = settings.ROOT / "exports"
     exports.mkdir(exist_ok=True)
     (exports / "grc-assessment.html").write_text(to_html(blocks), encoding="utf-8", newline="\n")
     (exports / "grc-assessment.docx").write_bytes(to_word(blocks))
-    print("Wrote docs/grc-assessment.md, exports/grc-assessment.html, and exports/grc-assessment.docx")
+    print("Wrote grc-assessment.md and ai-governance.md in docs/, and web and Word copies of the assessment in exports/")
 
 
 if __name__ == "__main__":

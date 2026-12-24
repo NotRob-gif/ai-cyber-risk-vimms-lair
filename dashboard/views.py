@@ -12,6 +12,7 @@ import streamlit as st
 
 from dashboard import charts
 from riskcase import evaluate, report, risk, settings
+from riskcase.ai_review import build_ai_review, load_review
 from riskcase.figures import SCENARIO_NAMES
 
 QUIET = {"displayModeBar": False}
@@ -493,8 +494,7 @@ def oversight():
         ])
         st.caption("The rules and the ticket check keep running, so switching a model off leaves the basic protection in place.")
 
-    table = risk._read("grc", "ai_rmf.csv")
-    table.insert(0, "function", table["subcategory_id"].str.split().str[0].str.title())
+    table = load_review()
     counts = table["status"].value_counts()
     st.subheader("The review")
     for column, name in zip(st.columns(3), ["Done", "Partly", "Gap"]):
@@ -529,17 +529,19 @@ def _build_exports(status_items):
         for folder in ("grc", "incident"):
             for path in sorted((settings.DATA / folder).glob("*.csv")):
                 archive.write(path, f"{folder}/{path.name}")
-    return report.to_word(blocks), report.to_html(blocks), report.to_markdown(blocks), bundle.getvalue()
+    return report.to_word(blocks), report.to_html(blocks), report.to_markdown(blocks), bundle.getvalue(), report.to_word(build_ai_review())
 
 
 def reports():
     st.title("Reports")
     st.markdown("The full risk assessment, built from the same data as this dashboard. It uses the statuses in the fix tracker.")
-    word, web, text, bundle = _build_exports(tuple(sorted(current_status().items())))
-    for column, (label, note, data, name, kind) in zip(st.columns(4), [
-        ("Word document", "Best for sending or editing", word, "risk-assessment.docx", "application/vnd.openxmlformats-officedocument.wordprocessingml.document"),
-        ("Web page", "Opens anywhere. Print it to make a PDF", web, "risk-assessment.html", "text/html"),
-        ("Markdown", "Plain text for GitHub", text, "risk-assessment.md", "text/markdown"),
+    word, web, text, bundle, ai_word = _build_exports(tuple(sorted(current_status().items())))
+    word_type = "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+    for column, (label, note, data, name, kind) in zip(st.columns(5), [
+        ("Risk assessment, Word", "Best for sending or editing", word, "risk-assessment.docx", word_type),
+        ("AI review, Word", "The oversight review of both models", ai_word, "ai-review.docx", word_type),
+        ("Risk assessment, web page", "Opens anywhere. Print it to make a PDF", web, "risk-assessment.html", "text/html"),
+        ("Risk assessment, text", "Markdown for GitHub", text, "risk-assessment.md", "text/markdown"),
         ("All registers (CSV)", "Opens in Excel", bundle, "registers.zip", "application/zip"),
     ]):
         with column.container(border=True):

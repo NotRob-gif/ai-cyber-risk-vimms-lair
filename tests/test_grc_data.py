@@ -114,6 +114,14 @@ def test_risk_controls_are_all_assessed(grc):
     assert ids(grc["register"], "csf") <= set(grc["csf"]["subcategory_id"])
 
 
+def test_ai_review_uses_real_framework_ids_and_all_four_functions():
+    review, known = risk._read("grc", "ai_rmf.csv"), set(risk._read("nist", "ai-rmf-1.0-ids.csv")["subcategory_id"])
+    assert len(known) == 72
+    assert set(review["subcategory_id"]) <= known
+    assert set(review["subcategory_id"].str.split().str[0]) == {"GOVERN", "MAP", "MEASURE", "MANAGE"}
+    assert set(review["status"]) <= {"Done", "Partly", "Gap"}
+
+
 def test_all_six_csf_functions_are_covered(grc):
     assert set(grc["csf"]["function"]) == {"Govern", "Identify", "Protect", "Detect", "Respond", "Recover"}
     assert (grc["csf"]["target"] > grc["csf"]["current"]).all()
