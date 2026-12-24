@@ -28,7 +28,7 @@ On December 21, 2026, someone broke into Vimm's Lair and made its download butto
 
 All of this is reported by Censys. The AI model behind the agent is unknown.
 
-**Why it matters for risk:** the agent did not need new tricks. It found old, well-known flaws, quickly, on many sites at once. A flaw that nobody bothered to exploit last year is now much more likely to be found.
+**Why it matters for risk (my reading):** the agent did not need a new kind of attack. It found well-known types of flaws, quickly, on many sites at once. A flaw that nobody bothered to exploit last year is now much more likely to be found.
 
 ## Timeline
 
@@ -56,29 +56,41 @@ The full timeline has 23 entries: [`timeline.csv`](../data/incident/timeline.csv
 
 Sources disagree on one point. The owner wrote that the first wave lasted about an hour. Censys and a moderator put it at 2 hours 26 minutes.
 
+## How one file stood in for every game
+
+The attacker did not replace every game. According to Censys, three changes covered almost everything (reported):
+
+- **59 game archives** were replaced directly.
+- **72 of 83 emulator icons** were pointed at the malware.
+- **A hidden script on all 129,444 game pages** gave visitors the malware when they clicked download.
+
+It was one malware file, renamed to match whatever game the visitor picked. It was about 15 MB. That could pass for a Nintendo 64 or Game Boy Advance game, but not for a PlayStation 2 or GameCube disc, which usually runs over a gigabyte. No source says the attacker matched the size to each game.
+
+This is why file size is a useful clue but not proof. The detection experiment treats it that way: a size jump raises suspicion, and needs a second clue before it raises an alert.
+
 ## How the attack worked, and what would have stopped it
 
-Each step depended on a weakness. Break any link in this chain and the attack stops, or does far less damage.
+Each step depended on a weakness. Break any link in this chain and the attack stops, or does far less damage. The steps come from the Censys report. The weaknesses and fixes are my reading of those steps.
 
 | Step | What the attacker did | The weakness | What would have prevented it |
 |---|---|---|---|
 | **1. Break in** | Sent database commands through the site's admin code (SQL injection) | Text from a visitor was mixed into a database command | **Parameterized queries**, which keep input separate from commands. [CISA and the FBI](https://www.cisa.gov/news-events/alerts/2024/03/25/cisa-and-fbi-release-secure-design-alert-urge-manufacturers-eliminate-sql-injection-vulnerabilities) have asked software makers to use them everywhere |
 | **2. Get full control of the database** | Got administrator rights from that one flaw | The website used a database account with far more power than it needed | **Least privilege.** The website's account should not be able to create logins, triggers, or administrators |
-| **3. Take over the download servers** | Slipped extra options into the 7-Zip commands that unpack uploads, then planted web shells | A command was built from input, and upload folders could run code | **Fixed commands and server-made file names** ([OWASP](https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html)), and an isolated place to unpack uploads |
+| **3. Take over the download servers** | Slipped extra options into the 7-Zip commands that unpack uploads, then planted web shells | A command was built from input the attacker controlled, and the servers ran files that were placed on them | **Fixed commands and server-made file names** ([OWASP](https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html)), and an isolated place to unpack uploads |
 | **4. Swap the downloads** | Replaced files and pointed links at malware | Nothing independent checked that the served file was the approved file | **A signed list of approved files**, with the signing key kept offline ([The Update Framework](https://theupdateframework.io/security/) explains why) |
 | **5. Survive the cleanup** | Used an admin account, two dormant accounts, a database login, and triggers that put deleted changes back | The first fix removed the malware but not every way back in | **Rebuild from known-good copies**, reset every privileged login, and find the root cause before reopening |
-| **6. Come back in disguise** | Added a hidden script to every page and named the malware after the game you wanted | One account could change 129,444 pages with no approval and no alarm | **Two people for bulk changes**, and a content security policy that blocks scripts the site did not approve |
+| **6. Come back in disguise** | Added a hidden script to every page and named the malware after the game you wanted | One login could change 129,444 pages, and nothing stopped it | **Two people for bulk changes**, and a content security policy that blocks scripts the site did not approve |
 | **7. Reach your PC** | Got visitors to run the file, which told Microsoft Defender to look away | Visitors had no independent way to tell a real file from a fake one | **Hashes published somewhere the website cannot change**, and never serving a program from the game section |
 
 Steps 1 through 6 are reported by Censys. Step 7 is confirmed, because Censys analyzed the malware itself. The [attack path file](../data/incident/attack_path.csv) adds how to detect each step, the matching NIST controls, and the MITRE ATT&CK techniques.
 
 ### If a site could only do three things
 
-1. **Use parameterized queries.** This closes the front door. No step after it happens.
+1. **Use parameterized queries.** This closes the front door that was reported. Most of the later steps used the access it gave.
 2. **Limit the website's database account.** If the door is left open anyway, one flaw no longer hands over everything.
 3. **Check served files against a signed list, from a separate server.** If both of those fail, swapped files get caught in minutes, whoever put them there and however they got in.
 
-The first two prevent this attack. The third one catches the attack nobody saw coming, which is why it matters most in the long run.
+The first two would likely have stopped this attack. The third one catches the attack nobody saw coming, which is why it matters most in the long run.
 
 ### Prevention has limits
 
@@ -90,7 +102,7 @@ The first two prevent this attack. The third one catches the attack nobody saw c
 
 - Turn on file name extensions in Windows. A game file should never end in `.exe`, or be a program pretending to be a `.zip`.
 - Compare the file's hash with a list that does not come from the same website.
-- If you ran a download from Vimm's Lair between 2:15 PM Central on December 21 and 3:30 PM Central on December 22, follow the [moderator's advice](https://vimm.net/bbs/?Post=40775): disconnect the PC, change your passwords from a different device, and reinstall Windows. [vimm-check](https://github.com/NotRob-gif/vimm-check) looks for known traces, but a clean result is not proof.
+- If you ran a download from Vimm's Lair between 2:15 PM Central on December 21 and 3:30 PM Central on December 22, follow the [moderator's advice](https://vimm.net/bbs/?Post=40775): disconnect the PC, back up what you need, change your passwords, and reinstall Windows. Change the passwords from a different device. [vimm-check](https://github.com/NotRob-gif/vimm-check) looks for known traces, but a clean result is not proof.
 
 ## What the malware does
 
@@ -117,7 +129,7 @@ The first two prevent this attack. The third one catches the attack nobody saw c
 
 ## How the response went
 
-This is not a criticism. One person was up against an attacker with an AI agent.
+This is not a criticism. A small site was up against an attacker with an AI agent.
 
 **What worked**
 
