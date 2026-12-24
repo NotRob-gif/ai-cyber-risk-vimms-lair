@@ -15,6 +15,11 @@ import numpy as np
 import pandas as pd
 
 
+def percent(share):
+    """62.5 percent is written as 63%. Python's own rounding would say 62%."""
+    return f"{math.floor(share * 100 + 0.5)}%"
+
+
 def confusion(truth, alerts):
     truth, alerts = np.asarray(truth), np.asarray(alerts)
     return {

@@ -15,6 +15,7 @@ import re
 import pandas as pd
 
 from riskcase import risk, settings
+from riskcase.evaluate import percent
 
 TITLE = "Cyber Risk Assessment: Download Site Supply Chain Attack"
 LABEL = (
@@ -189,16 +190,16 @@ def build_report(status=None):
         ("p", "A simulated site was used to compare nine plain rules with a machine learning model (Isolation Forest). "
               f"Averages over {summary['repeats']['runs']} runs:"),
         ("table", pd.DataFrame([
-            [name, f"{x.precision_mean:.0%}", f"{x.recall_mean:.0%}", f"{x.f1_mean:.2f}", f"{x.alerts_per_day_mean:.0f}"]
+            [name, percent(x.precision_mean), percent(x.recall_mean), f"{x.f1_mean:.2f}", f"{x.alerts_per_day_mean:.0f}"]
             for name, x in (("Rules", r), ("Isolation Forest", m))],
             columns=["Detector", "Alerts that were real", "Attack records caught", "F1", "Alerts per day"])),
         ("list", [
             f"The rules scored higher in {wins} of {summary['repeats']['runs']} runs, by a small margin.",
             f"Reliable change tickets helped more. When 99.5 percent of real changes had a ticket, a stricter rule caught "
-            f"{strict.recall_mean:.0%} of attack records instead of {usual.recall_mean:.0%}, with the same "
+            f"{percent(strict.recall_mean)} of attack records instead of {percent(usual.recall_mean)}, with the same "
             f"{strict.alerts_per_day_mean:.0f} alerts a day.",
-            f"A second model that reads the code added to web pages did better. It caught {page.recall_mean['Page reader']:.0%} of "
-            f"tampered pages, against {page.recall_mean['Page rules']:.0%} for page rules, but it missed every script stored on the "
+            f"A second model that reads the code added to web pages did better. It caught {percent(page.recall_mean['Page reader'])} of "
+            f"tampered pages, against {percent(page.recall_mean['Page rules'])} for page rules, but it missed every script stored on the "
             "site under a normal name.",
             "Recommendation: start with rules, tickets, and outside file checks. Pilot the models later, as a second line only.",
         ]),
