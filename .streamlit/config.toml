@@ -10,3 +10,7 @@ toolbarMode = "minimal"
 
 [browser]
 gatherUsageStats = false
+
+# Skip the "what is your email?" question the first time it starts
+[server]
+showEmailPrompt = false

@@ -38,6 +38,17 @@ def test_what_if_uses_the_nist_tables():
     assert any("Risk is **Very Low**" in text.value for text in app.markdown)
 
 
+def test_finishing_every_linked_fix_lowers_the_risk():
+    app = open_page("tracker")
+    for fix in ("A-06", "A-07", "A-21"):                    # the three fixes linked to R-02
+        assert not any("R-02 Injection" in text.value for text in app.markdown)
+        app.selectbox(key="tracker_fix").set_value(fix).run()
+        app.segmented_control(key=f"tracker_status_{fix}").set_value("Done").run()
+        assert not app.exception
+    assert any("R-02 Injection flaw hands over the database: Very High to **Low**" in text.value for text in app.markdown)
+    assert "A-07 is done, but A-03 is not." in app.warning[0].value
+
+
 def test_practice_keeps_score():
     app = open_page("alerts")
     app.radio[0].set_value("Real attack").run()

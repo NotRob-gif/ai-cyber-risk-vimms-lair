@@ -132,7 +132,7 @@ Any administrator can do it without asking. The rules and the ticket check keep 
 |---|---|---|---|---|
 | MANAGE 1.1 | Should it be used at all? | Not as the main control. The page reader is worth a pilot. The change model is not, because plain rules did as well. | Done | Decide again after the 90-day trial |
 | MANAGE 2.1 | Is there a simpler way? | Yes, and it comes first: tickets, rules, and signed file lists. | Done | Finish those before any pilot |
-| MANAGE 2.4 | Who can turn it off, and when? | Any administrator. Conditions are listed in the governance review. | Done | Test the switch |
+| MANAGE 2.4 | Who can turn it off, and when? | Any administrator. The conditions are listed in the oversight review. | Done | Test the switch |
 | MANAGE 4.1 | What happens after it goes live? | A monitoring plan exists, but it has never been used. | Gap | Start with the silent trial |
 | MANAGE 4.3 | Will mistakes be shared and learned from? | Missed attacks and false alarms are part of the lessons-learned step in the response plan. | Partly | Add a model section to the incident report |
 

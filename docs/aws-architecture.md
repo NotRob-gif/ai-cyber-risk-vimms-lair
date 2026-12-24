@@ -6,7 +6,7 @@
 
 ## Do you even need it?
 
-For this project, no. The model trains in under two seconds on a laptop. A real site might want AWS for three reasons:
+For this project, no. The model trains in a few seconds on an ordinary computer. A real site might want AWS for three reasons:
 
 - The site and its monitoring live on separate systems, so one break-in does not take out both. That is a direct lesson from this attack.
 - Every training run and every approval leaves a record.
@@ -112,7 +112,7 @@ Prices change, so none are listed here. Check the [SageMaker AI pricing page](ht
 
 ## What was tested, and what was not
 
-**Tested on my computer**
+**Tested locally**
 
 - `train.py` and `inference.py` run in SageMaker's folder layout and give the same alerts as the main experiment.
 - They also run with the library versions in AWS's containers.

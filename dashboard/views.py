@@ -125,8 +125,10 @@ def overview():
     todo = actions[actions["action_id"].map(status) != "Done"].head(6)
     table = todo.assign(status=todo["action_id"].map(status))[["action_id", "action", "phase", "effort", "owner", "highest_risk", "status"]]
     st.dataframe(color_levels(table, ["highest_risk"]), hide_index=True, column_config={
-        "action_id": "ID", "action": st.column_config.TextColumn("Fix", width="large"), "phase": "Deadline", "effort": "Effort",
-        "owner": "Owner", "highest_risk": "Worst risk it helps", "status": "Status"})
+        "action_id": st.column_config.TextColumn("ID", width=52), "action": st.column_config.TextColumn("Fix", width=395),
+        "phase": st.column_config.TextColumn("Deadline", width=100), "effort": st.column_config.TextColumn("Effort", width=66),
+        "owner": st.column_config.TextColumn("Owner", width=110), "highest_risk": st.column_config.TextColumn("Worst risk", width=85),
+        "status": st.column_config.TextColumn("Status", width=92)})
 
 
 def incident():
@@ -289,23 +291,29 @@ def tracker():
     st.title("Fix tracker")
     simulated("Progress is simulated. Change a status and the overview, matrix, and reports follow. Changes last until you close the page.")
 
-    shown = actions.assign(status=actions["action_id"].map(status))
-    edited = st.data_editor(
-        shown[["action_id", "action", "status", "phase", "effort", "owner", "depends_on", "risks", "done_when"]],
-        hide_index=True, height=560, key="tracker_editor",
-        disabled=["action_id", "action", "phase", "effort", "owner", "risks", "done_when", "depends_on"],
-        column_config={"action_id": "ID", "action": st.column_config.TextColumn("Fix", width="large"), "phase": "Deadline", "effort": "Effort",
-                       "owner": "Owner", "risks": "Risks", "done_when": st.column_config.TextColumn("Done when", width="medium"),
-                       "depends_on": "Needs first", "status": st.column_config.SelectboxColumn("Status (click to change)", options=STATUS_CHOICES, required=True)})
-    status = dict(zip(edited["action_id"], edited["status"]))
-    if status != st.session_state["status"]:
-        st.session_state["status"] = status
-        st.rerun()
+    with st.container(border=True):
+        names = dict(zip(actions["action_id"], actions["action"]))
+        left, right = st.columns([3, 2], vertical_alignment="bottom")
+        chosen = left.selectbox("Pick a fix", actions["action_id"], format_func=lambda i: f"{i} {names[i]}", key="tracker_fix")
+        picked = right.segmented_control("Its status", STATUS_CHOICES, default=status[chosen], required=True, key=f"tracker_status_{chosen}")
+        if picked != status[chosen]:
+            status = {**status, chosen: picked}
+            st.session_state["status"] = status
+        fix = actions.set_index("action_id").loc[chosen]
+        st.markdown(f"{fix['detail']}  \n**Done when:** {fix['done_when']}.  \n"
+                    f"**Helps with:** {', '.join(risk.split_ids(fix['risks']))}. **Needs first:** {', '.join(risk.split_ids(fix['depends_on'])) or 'nothing'}.")
 
     too_early = [f"{a.action_id} is done, but {need} is not." for a in actions.itertuples() for need in risk.split_ids(a.depends_on)
                  if status[a.action_id] == "Done" and status[need] != "Done"]
     if too_early:
         st.warning("Out of order: " + " ".join(too_early), icon=":material/warning:")
+
+    today = risk.level_today(table, status)
+    dropped = today[today["treated"]]
+    st.subheader("What it changes")
+    st.markdown(f"Risks that dropped to a lower rating: **{len(dropped)} of {len(table)}**. A risk drops when every fix linked to it is done.")
+    if len(dropped):
+        bullet_list(f"{r.risk_id} {r.title}: {r.level} to **{r.level_today}**" for r in dropped.itertuples())
 
     st.subheader("Progress by deadline")
     for column, phase in zip(st.columns(len(risk.PHASES)), risk.PHASES):
@@ -314,10 +322,13 @@ def tracker():
         column.metric(phase, f"{done} of {len(ids)}", border=True)
         column.progress(done / len(ids))
 
-    today = risk.level_today(table, status)
-    st.subheader("What it changes")
-    st.markdown(f"**{int(today['treated'].sum())} of {len(table)}** risks have every fix done and have dropped to their lower rating.")
-    st.download_button("Download as CSV", edited.to_csv(index=False), "fix-tracker.csv", "text/csv", icon=":material/download:", on_click="ignore")
+    st.subheader("Every fix")
+    everything = actions.assign(status=actions["action_id"].map(status))[
+        ["action_id", "action", "status", "phase", "effort", "owner", "depends_on", "risks", "done_when"]]
+    st.dataframe(everything, hide_index=True, height=560, column_config={
+        "action_id": "ID", "action": st.column_config.TextColumn("Fix", width=400), "status": "Status", "phase": "Deadline", "effort": "Effort",
+        "owner": "Owner", "depends_on": "Needs first", "risks": "Risks", "done_when": st.column_config.TextColumn("Done when", width="medium")})
+    st.download_button("Download as CSV", everything.to_csv(index=False), "fix-tracker.csv", "text/csv", icon=":material/download:", on_click="ignore")
 
 
 # ---------------------------------------------------------------------------
