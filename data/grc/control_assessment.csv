@@ -1,0 +1,45 @@
+control_id,what_it_means_here,finding,evidence,basis,actions
+AC-2,Know every account and who owns it.,Gap,Reported,An admin account was added and two dormant accounts were taken over.,A-03;A-08
+AC-2(3),Shut off accounts nobody uses.,Gap,Reported,The dormant accounts still worked.,A-08
+AC-5,No single person should be able to change everything.,Gap,Assumption,No source mentions a second approver or a second administrator.,A-12;A-18
+AC-6,Give each account only the access it needs.,Gap,Reported,One flaw in the website gave full database rights.,A-07
+AU-6,"Someone, or something, reviews the logs.",Gap,Assumption,Users appear to have noticed first.,A-14
+AU-9,Keep logs where an attacker cannot erase them.,Not known,Unknown,No source says where logs are kept.,A-14
+AU-12,Record the events that matter.,Not known,Unknown,No source says what is logged.,A-14
+CA-7,Keep checking that controls still work.,Gap,Assumption,No source mentions ongoing checks.,A-11;A-22
+CM-3,Changes are reviewed and approved.,Gap,Reported,"129,444 pages changed and no approval step stopped it.",A-12
+CM-5,Only certain people and systems can make changes.,Gap,Reported,The website itself could change what visitors download.,A-07;A-10
+CM-7,Turn off anything a server does not need.,Gap,Reported,Upload handling could run code on the download servers.,A-09
+CM-8,Keep a list of every component.,Not known,Unknown,No source says whether tools like 7-Zip were tracked.,A-16
+CM-14,Refuse files that are not signed.,Gap,Assumption,"Swapped files were served, so nothing rejected them.",A-10
+CP-2,Plan for keeping the service going.,Not known,Unknown,No public plan.,A-17;A-18
+CP-4,Practice the plan.,Not known,Unknown,No source mentions a restore test.,A-17
+CP-9,Keep good backups.,Not known,Unknown,The owner has not said whether clean backups exist.,A-17
+CP-10,Restore to a state you know is clean.,Partly working,Confirmed,"Recovery is under way, but the first one did not hold.",A-02;A-04
+IA-2(1),Administrators sign in with a second factor.,Not known,Unknown,No source says.,A-08
+IA-5,Protect and replace passwords and keys.,Not known,Unknown,No source says how passwords are stored or whether they were reset.,A-03
+IR-2,People know their part before an incident.,Not known,Unknown,No source says.,A-18;A-19
+IR-4,Handle an incident from start to finish.,Partly working,Confirmed,"The owner acted the same day, but the attacker came back.",A-01;A-19
+IR-4(1),Contain obvious attacks automatically.,Gap,Assumption,No sign of automatic containment.,A-15
+IR-6,Tell the right people quickly.,Partly working,Confirmed,Volunteers posted warnings. The first full owner statement came about 56 hours after the first bad file.,A-05;A-20
+IR-8,Have a written response plan.,Gap,Assumption,No public sign of one.,A-19
+RA-3,Assess risks on a schedule.,Not known,Unknown,No source says. This project is an example of one.,A-19
+RA-5,Look for flaws before attackers do.,Gap,Reported,An attacker found the injection flaw first.,A-16;A-21
+SA-11,Test code for security flaws.,Gap,Assumption,The flaw was in the site's own admin code.,A-06;A-21
+SA-22,Replace components nobody supports anymore.,Not known,Unknown,No source says.,A-16
+SC-7,Limit who can reach sensitive areas.,Not known,Unknown,No source says who could reach the admin area.,A-08;A-15
+SC-18,Control which scripts run in the browser.,Gap,Reported,A script the site did not approve ran on every game page.,A-13
+SC-28,Protect stored data.,Not known,Unknown,No source says how account data is stored.,A-20
+SC-39,Keep risky processes separate.,Gap,Reported,Uploads were processed on the servers that hand out files.,A-09
+SI-2,Patch known flaws on time.,Not known,Unknown,No source says.,A-16
+SI-2(7),"Find and fix the root cause, not just the symptom.",Gap,Confirmed,The bad downloads came back after the first fix.,A-02;A-03;A-19
+SI-3,Scan for malware.,Not known,Unknown,No source says whether uploads are scanned.,A-09
+SI-4,Watch systems for signs of attack.,Gap,Assumption,No source mentions monitoring.,A-11;A-14
+SI-7,Detect changes that nobody approved.,Gap,Reported,59 archives were replaced and still served.,A-10;A-11
+SI-7(1),Run those checks on a schedule.,Gap,Assumption,A scheduled check would have flagged the swap.,A-11
+SI-7(6),Use cryptography to prove a file is unchanged.,Gap,Assumption,No signed list of files is mentioned.,A-10
+SI-7(12),Let people verify a file before they run it.,Gap,Assumption,Visitors had no independent way to check.,A-10
+SI-7(15),Prove who a program came from before it is installed.,Gap,Assumption,Emulator downloads could be swapped without a warning.,A-10
+SI-10,Never trust input.,Gap,Reported,SQL injection and option injection were the two reported ways in.,A-06;A-09
+SR-3,Manage risk from suppliers and tools.,Not known,Unknown,No source says.,A-16
+SR-4,Know where each file came from and who approved it.,Gap,Assumption,Swapped files were not told apart from approved ones.,A-10;A-12
