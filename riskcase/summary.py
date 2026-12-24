@@ -91,7 +91,7 @@ h1{font-size:23pt;line-height:1.15;margin:0 0 4pt}h2{font-size:14pt;margin:0 0 5
 .very-high{background:#f3b4b4}.high{background:#f9cdb8}.moderate{background:#fce3a1}.low{background:#b9e6c0}
 .wide{margin-top:13pt}table{border-collapse:collapse;width:100%;font-size:11pt;margin:2pt 0 6pt}th,td{text-align:left;padding:4pt 8pt 4pt 0;border-bottom:1px solid #dedede}
 th{border-bottom:1.5px solid #8a8a8a;font-weight:600}th+th,td+td{text-align:right;width:1.55in;padding-right:0}
-footer{margin-top:13pt;padding-top:8pt;border-top:1px solid #c2c2c2;font-size:10.5pt;color:#5c5c5c}.split{display:flex;justify-content:space-between}
+footer{margin-top:13pt;padding-top:8pt;border-top:1px solid #c2c2c2;font-size:10.5pt;color:#5c5c5c}
 """
 
 
@@ -126,6 +126,6 @@ def to_page():
 <p>{rich(c["advice"])}</p></section>
 <section class="wide"><h2>Limits</h2><p>{rich(c["limits"])}</p></section>
 <footer><p>Methods: {html.escape(c["methods"])}</p>
-<p class="split"><span>Full project: github.com/NotRob-gif/ai-cyber-risk-vimms-lair</span><span>{report.CREDIT}</span></p></footer>
+<p>Full project: github.com/NotRob-gif/ai-cyber-risk-vimms-lair</p></footer>
 </body></html>
 """

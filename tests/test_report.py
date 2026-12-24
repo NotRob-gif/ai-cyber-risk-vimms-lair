@@ -44,7 +44,7 @@ def test_the_saved_ai_review_is_up_to_date():
 def test_the_saved_one_page_summary_is_up_to_date():
     saved = (report.settings.ROOT / "docs" / "one-page-summary.md").read_text(encoding="utf-8")
     assert saved == report.to_markdown(build_summary()), "Run: python -m riskcase.report"
-    assert report.CREDIT in saved and report.CREDIT in to_page()
+    assert report.CREDIT in saved
 
 
 def test_dashboard_progress_reaches_the_report():
