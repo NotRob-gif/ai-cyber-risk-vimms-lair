@@ -10,11 +10,11 @@ S08,Vimm's Lair message board index (post titles only),Primary,2026-12-24,https:
 S09,"StepSecurity, detection guidance for Mops Stealer",Secondary,2026-12-08,https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines,What the malware family usually does
 S10,"Dexerto, news report",Secondary,2026-12-22,https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/,When users first complained
 S11,"The Hacker News, news report",Secondary,2026-12-23,https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html,Cross-check of the entry flaws
-P01,"CISA and FBI, Secure by Design Alert: Eliminating SQL Injection Vulnerabilities in Software",Guidance,2024-03-25,https://www.cisa.gov/news-events/alerts/2024/03/25/cisa-and-fbi-release-secure-design-alert-urge-manufacturers-eliminate-sql-injection-vulnerabilities,Preventing SQL injection
+P01,"CISA and FBI, Secure by Design Alert: Eliminating SQL Injection Vulnerabilities in Software",Guidance,2024-03-25,https://www.ic3.gov/Media/News/2024/240325.pdf,Preventing SQL injection
 P02,"OWASP, OS Command Injection Defense Cheat Sheet",Guidance,Living page,https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html,Preventing option injection
 P03,"OWASP, File Upload Cheat Sheet",Guidance,Living page,https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html,Handling uploads safely
 P04,"NSA and ASD, Detect and Prevent Web Shell Malware",Guidance,2020-04-21,https://media.defense.gov/2020/Jun/09/2002313081/-1/-1/0/CSI-DETECT-AND-PREVENT-WEB-SHELL-MALWARE-20200422.PDF,Finding web shells
-P05,"The Update Framework, security design principles",Guidance,Living page,https://theupdateframework.io/security/,Protecting downloads when the server is compromised
+P05,"The Update Framework, frequently asked questions",Guidance,Living page,https://theupdateframework.io/faq,Keeping signing keys away from the server
 P06,"MITRE, CWE-89 (SQL injection) and CWE-88 (argument injection)",Guidance,Living page,https://cwe.mitre.org/data/definitions/88,Naming the two entry flaws
 P07,MITRE ATT&CK Enterprise v20.2,Guidance,2026-12-23,https://attack.mitre.org/,Naming the attacker techniques
 N01,"NIST SP 800-30 Rev. 1, Guide for Conducting Risk Assessments",Standard,2012-09,https://csrc.nist.gov/pubs/sp/800/30/r1/final,Risk scoring tables G-5 and I-2

@@ -531,11 +531,11 @@ If personal data was taken, then late or missing notices can bring legal trouble
 | S09 | [StepSecurity, detection guidance for Mops Stealer](https://www.stepsecurity.io/blog/mops-stealer-detection-claude-developer-machines) | Secondary | 2026-12-08 |
 | S10 | [Dexerto, news report](https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/) | Secondary | 2026-12-22 |
 | S11 | [The Hacker News, news report](https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html) | Secondary | 2026-12-23 |
-| P01 | [CISA and FBI, Secure by Design Alert: Eliminating SQL Injection Vulnerabilities in Software](https://www.cisa.gov/news-events/alerts/2024/03/25/cisa-and-fbi-release-secure-design-alert-urge-manufacturers-eliminate-sql-injection-vulnerabilities) | Guidance | 2024-03-25 |
+| P01 | [CISA and FBI, Secure by Design Alert: Eliminating SQL Injection Vulnerabilities in Software](https://www.ic3.gov/Media/News/2024/240325.pdf) | Guidance | 2024-03-25 |
 | P02 | [OWASP, OS Command Injection Defense Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/OS_Command_Injection_Defense_Cheat_Sheet.html) | Guidance | Living page |
 | P03 | [OWASP, File Upload Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/File_Upload_Cheat_Sheet.html) | Guidance | Living page |
 | P04 | [NSA and ASD, Detect and Prevent Web Shell Malware](https://media.defense.gov/2020/Jun/09/2002313081/-1/-1/0/CSI-DETECT-AND-PREVENT-WEB-SHELL-MALWARE-20200422.PDF) | Guidance | 2020-04-21 |
-| P05 | [The Update Framework, security design principles](https://theupdateframework.io/security/) | Guidance | Living page |
+| P05 | [The Update Framework, frequently asked questions](https://theupdateframework.io/faq) | Guidance | Living page |
 | P06 | [MITRE, CWE-89 (SQL injection) and CWE-88 (argument injection)](https://cwe.mitre.org/data/definitions/88) | Guidance | Living page |
 | P07 | [MITRE ATT&CK Enterprise v20.2](https://attack.mitre.org/) | Guidance | 2026-12-23 |
 | N01 | [NIST SP 800-30 Rev. 1, Guide for Conducting Risk Assessments](https://csrc.nist.gov/pubs/sp/800/30/r1/final) | Standard | 2012-09 |
