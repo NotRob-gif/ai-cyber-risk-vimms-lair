@@ -20,6 +20,12 @@ It answers four questions:
 - **Simple rules slightly beat machine learning.** Across 30 repeat runs, the rules scored higher in 21.
 - **A better habit beat a better detector.** Making sure every change has a ticket helped more than adding the model did.
 
+## Read these first
+
+1. [What happened, and how it could have been prevented](docs/incident-investigation.md)
+2. [The risk assessment](docs/grc-assessment.md). The first page is the summary, and the rest is the backup for it
+3. [The incident response plan](docs/incident-response-plan.md)
+
 ## What's in here
 
 | Folder | What it is |
