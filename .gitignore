@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Trained model files are rebuilt by the experiment, never committed
+*.joblib
+*.pkl
+
+# Local output from the dashboard and AWS dry runs
+exports/
+aws/local_test_output/
+
+# Secrets never belong in this repository
+.env
+.aws/
+*.pem
+.streamlit/secrets.toml
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
