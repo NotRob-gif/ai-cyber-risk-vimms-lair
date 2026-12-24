@@ -17,14 +17,16 @@ It answers four questions:
 
 - **The attack started with a very old flaw.** According to [Censys](https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/), the way in was SQL injection, which has had a known fix for decades. Malware was reaching visitors 56 minutes later.
 - **The first cleanup did not hold.** The malware was removed, but not every way back in. Bad downloads returned about four and a half hours later.
-- **Simple rules slightly beat machine learning.** Across 30 repeat runs, the rules scored higher in 21.
-- **A better habit beat a better detector.** Making sure every change has a ticket helped more than adding the model did.
+- **Simple rules slightly beat machine learning at judging changes.** Across 30 repeat runs, the rules scored higher in 21.
+- **Machine learning won at reading web pages.** It caught tricks nobody had written a rule for, and completely missed one that looked normal.
+- **A better habit beat a better detector.** Making sure every change has a ticket helped more than adding the first model did.
 
 ## Read these first
 
 1. [What happened, and how it could have been prevented](docs/incident-investigation.md)
 2. [The risk assessment](docs/grc-assessment.md). The first page is the summary, and the rest is the backup for it
-3. [The incident response plan](docs/incident-response-plan.md)
+3. [Can software catch this kind of attack?](docs/experiment-results.md) The results of both detection tests
+4. [The incident response plan](docs/incident-response-plan.md)
 
 ## What's in here
 

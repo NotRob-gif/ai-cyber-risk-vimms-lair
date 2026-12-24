@@ -1,24 +1,24 @@
 detector,is_tampered,kind,flagged,changes,share_flagged
-Ticket check,0,add_comment,674,8580,0.0786
-Ticket check,0,add_gallery,251,2962,0.0847
-Ticket check,0,add_hidden_menu,113,1406,0.0804
-Ticket check,0,add_picture,777,10147,0.0766
-Ticket check,0,add_video,234,3009,0.0778
-Ticket check,0,add_wiki_link,295,3589,0.0822
-Ticket check,0,edit_facts,988,12277,0.0805
-Ticket check,0,edit_text,1970,24263,0.0812
-Ticket check,0,move_to_mirror,113,1508,0.0749
-Ticket check,0,new_vendor,58,700,0.0829
-Ticket check,0,one_off,116,1461,0.0794
-Ticket check,0,update_site_script,155,2098,0.0739
-Ticket check,1,blends_in,347,360,0.9639
+Ticket check,0,add_comment,712,8580,0.083
+Ticket check,0,add_gallery,236,2962,0.0797
+Ticket check,0,add_hidden_menu,103,1406,0.0733
+Ticket check,0,add_picture,801,10147,0.0789
+Ticket check,0,add_video,249,3009,0.0828
+Ticket check,0,add_wiki_link,302,3589,0.0841
+Ticket check,0,edit_facts,954,12277,0.0777
+Ticket check,0,edit_text,1916,24263,0.079
+Ticket check,0,move_to_mirror,116,1508,0.0769
+Ticket check,0,new_vendor,68,700,0.0971
+Ticket check,0,one_off,104,1461,0.0712
+Ticket check,0,update_site_script,171,2098,0.0815
+Ticket check,1,blends_in,351,360,0.975
 Ticket check,1,form_swap,350,360,0.9722
-Ticket check,1,hidden_script,348,360,0.9667
-Ticket check,1,invisible_link,348,360,0.9667
-Ticket check,1,link_swap,353,360,0.9806
-Ticket check,1,outside_script,352,360,0.9778
-Ticket check,1,picture_trick,346,360,0.9611
-Ticket check,1,redirect,356,360,0.9889
+Ticket check,1,hidden_script,347,360,0.9639
+Ticket check,1,invisible_link,347,360,0.9639
+Ticket check,1,link_swap,351,360,0.975
+Ticket check,1,outside_script,346,360,0.9611
+Ticket check,1,picture_trick,348,360,0.9667
+Ticket check,1,redirect,349,360,0.9694
 Page rules,0,add_comment,0,8580,0.0
 Page rules,0,add_gallery,0,2962,0.0
 Page rules,0,add_hidden_menu,0,1406,0.0
@@ -42,40 +42,40 @@ Page rules,1,redirect,360,360,1.0
 Page reader,0,add_comment,0,8580,0.0
 Page reader,0,add_gallery,0,2962,0.0
 Page reader,0,add_hidden_menu,0,1406,0.0
-Page reader,0,add_picture,155,10147,0.0153
+Page reader,0,add_picture,681,10147,0.0671
 Page reader,0,add_video,0,3009,0.0
 Page reader,0,add_wiki_link,0,3589,0.0
-Page reader,0,edit_facts,579,12277,0.0472
+Page reader,0,edit_facts,0,12277,0.0
 Page reader,0,edit_text,0,24263,0.0
 Page reader,0,move_to_mirror,0,1508,0.0
 Page reader,0,new_vendor,0,700,0.0
 Page reader,0,one_off,0,1461,0.0
 Page reader,0,update_site_script,0,2098,0.0
 Page reader,1,blends_in,0,360,0.0
-Page reader,1,form_swap,338,360,0.9389
-Page reader,1,hidden_script,348,360,0.9667
-Page reader,1,invisible_link,348,360,0.9667
-Page reader,1,link_swap,310,360,0.8611
-Page reader,1,outside_script,312,360,0.8667
-Page reader,1,picture_trick,348,360,0.9667
-Page reader,1,redirect,353,360,0.9806
+Page reader,1,form_swap,360,360,1.0
+Page reader,1,hidden_script,360,360,1.0
+Page reader,1,invisible_link,360,360,1.0
+Page reader,1,link_swap,360,360,1.0
+Page reader,1,outside_script,360,360,1.0
+Page reader,1,picture_trick,360,360,1.0
+Page reader,1,redirect,360,360,1.0
 Page rules or reader,0,add_comment,0,8580,0.0
 Page rules or reader,0,add_gallery,0,2962,0.0
 Page rules or reader,0,add_hidden_menu,0,1406,0.0
-Page rules or reader,0,add_picture,155,10147,0.0153
+Page rules or reader,0,add_picture,681,10147,0.0671
 Page rules or reader,0,add_video,0,3009,0.0
 Page rules or reader,0,add_wiki_link,0,3589,0.0
-Page rules or reader,0,edit_facts,579,12277,0.0472
+Page rules or reader,0,edit_facts,0,12277,0.0
 Page rules or reader,0,edit_text,0,24263,0.0
 Page rules or reader,0,move_to_mirror,0,1508,0.0
 Page rules or reader,0,new_vendor,700,700,1.0
 Page rules or reader,0,one_off,0,1461,0.0
 Page rules or reader,0,update_site_script,0,2098,0.0
 Page rules or reader,1,blends_in,0,360,0.0
-Page rules or reader,1,form_swap,338,360,0.9389
+Page rules or reader,1,form_swap,360,360,1.0
 Page rules or reader,1,hidden_script,360,360,1.0
 Page rules or reader,1,invisible_link,360,360,1.0
 Page rules or reader,1,link_swap,360,360,1.0
 Page rules or reader,1,outside_script,360,360,1.0
-Page rules or reader,1,picture_trick,348,360,0.9667
+Page rules or reader,1,picture_trick,360,360,1.0
 Page rules or reader,1,redirect,360,360,1.0

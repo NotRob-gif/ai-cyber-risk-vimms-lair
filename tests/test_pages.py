@@ -46,6 +46,11 @@ def test_reader_scores_familiar_code_lower_than_strange_code():
     assert familiar < strange
 
 
+def test_a_change_always_changes_something():
+    changes = pages.make_changes(np.random.default_rng(2), 1500, 2, 0.92)
+    assert (changes["added_code"] != "").all()
+
+
 def test_same_file_rule_fires_on_the_third_item():
     records = pd.DataFrame({
         "timestamp": pd.to_datetime(["2030-01-01 10:00", "2030-01-01 11:00", "2030-01-01 12:00", "2030-01-03 12:00"]),

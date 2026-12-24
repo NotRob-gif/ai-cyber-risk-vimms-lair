@@ -61,4 +61,15 @@ The reader gets the same alert budget the page rules use in the budget month, wi
 
 ## Changes after the design was locked
 
-None so far.
+**One bug fix, made after seeing the first run.** Checking the reader's false alarms showed that 15 of the 21 in the main run were staff edits where nothing had changed: the simulator "updated" a year to the same year. An edit that changes nothing is not a change, so the simulator now redraws until something does. No detector, threshold, or rule was touched.
+
+The fix helps the reader, so both sets of numbers are here. The first run is also in the commit history. Averages over 30 runs:
+
+| Detector | Precision before | Precision after | Recall before | Recall after | F1 before | F1 after |
+|---|---|---|---|---|---|---|
+| Ticket check | 33% | 33% | 97% | 97% | 0.49 | 0.49 |
+| Page rules | 72% | 72% | 63% | 63% | 0.67 | 0.67 |
+| Page reader | 75% | 79% | 82% | 88% | 0.78 | 0.83 |
+| Page reader, dirty training | 67% | 71% | 58% | 64% | 0.62 | 0.67 |
+
+The conclusion is the same either way: the reader beat the page rules in 28 of 30 runs before the fix and in all 30 after it.

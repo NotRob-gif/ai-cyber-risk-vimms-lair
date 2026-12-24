@@ -114,4 +114,6 @@ A third option, **either one**, raises an alert when the rules or the model do.
 
 ## Changes after the design was locked
 
-None so far.
+No detector, threshold, or dataset changed. Two numbers were added to the summary after the first run: the range of the F1 gap across runs, and how many extra attacks and false alarms the model adds on top of the rules.
+
+A [second test](follow-up-design.md) was added later. It has its own design page and does not change this one.

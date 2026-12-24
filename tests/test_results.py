@@ -5,7 +5,7 @@ import json
 import pandas as pd
 import pytest
 
-from riskcase import experiment, settings
+from riskcase import experiment, follow_up, settings
 
 
 @pytest.fixture(scope="module")
@@ -39,3 +39,11 @@ def test_every_count_adds_up():
     assert (totals == summary["records"]["test"]).all()
     overlap = pd.read_csv(settings.RESULTS / "overlap.csv")
     assert overlap["attack_records"].sum() == summary["attack_records"]["test"]
+
+
+def test_saved_page_results_match_a_fresh_run():
+    test, _, _ = follow_up.page_run(settings.MAIN_SEED)
+    fresh = pd.DataFrame(follow_up.grade(test))
+    saved = pd.read_csv(settings.RESULTS / "page_metrics.csv")
+    counts = ["true_positives", "false_positives", "false_negatives", "true_negatives"]
+    assert fresh[counts].to_numpy().tolist() == saved[counts].to_numpy().tolist()

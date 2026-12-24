@@ -61,6 +61,7 @@ def build_report(status=None):
     tickets = pd.read_csv(settings.RESULTS / "ticket_experiment.csv").set_index(["ticket_rate", "policy", "detector"])
     usual = tickets.loc[(0.92, "R3 is a medium rule", "Rules")]
     strict = tickets.loc[(0.995, "R3 is a high rule", "Rules")]
+    page = pd.read_csv(settings.RESULTS / "page_summary.csv").query("training == 'Approved edits only'").set_index("detector")
 
     b = [("title", TITLE), ("note", LABEL), ("p", f"Prepared by {AUTHOR}")]
 
@@ -196,7 +197,10 @@ def build_report(status=None):
             f"Reliable change tickets helped more. When 99.5 percent of real changes had a ticket, a stricter rule caught "
             f"{strict.recall_mean:.0%} of attack records instead of {usual.recall_mean:.0%}, with the same "
             f"{strict.alerts_per_day_mean:.0f} alerts a day.",
-            "Recommendation: start with rules, tickets, and outside file checks. Pilot the model later, as a second line only.",
+            f"A second model that reads the code added to web pages did better. It caught {page.recall_mean['Page reader']:.0%} of "
+            f"tampered pages, against {page.recall_mean['Page rules']:.0%} for page rules, but it missed every script stored on the "
+            "site under a normal name.",
+            "Recommendation: start with rules, tickets, and outside file checks. Pilot the models later, as a second line only.",
         ]),
         ("p", "These numbers come from synthetic data and show what is possible, not what a real site would get."),
     ]

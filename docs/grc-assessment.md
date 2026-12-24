@@ -217,7 +217,8 @@ A simulated site was used to compare nine plain rules with a machine learning mo
 
 - The rules scored higher in 21 of 30 runs, by a small margin.
 - Reliable change tickets helped more. When 99.5 percent of real changes had a ticket, a stricter rule caught 95% of attack records instead of 87%, with the same 28 alerts a day.
-- Recommendation: start with rules, tickets, and outside file checks. Pilot the model later, as a second line only.
+- A second model that reads the code added to web pages did better. It caught 88% of tampered pages, against 62% for page rules, but it missed every script stored on the site under a normal name.
+- Recommendation: start with rules, tickets, and outside file checks. Pilot the models later, as a second line only.
 
 These numbers come from synthetic data and show what is possible, not what a real site would get.
 

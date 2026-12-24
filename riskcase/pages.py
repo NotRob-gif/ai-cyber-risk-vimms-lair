@@ -190,9 +190,12 @@ def make_changes(rng, staff_edits, tampered_per_kind, ticket_rate):
     jobs = [(makers[i], 0) for i in chosen] + [(t, 1) for t in TAMPERING for _ in range(tampered_per_kind)]
     rows = []
     for maker, is_tampered in jobs:
-        before = make_page(rng)
+        code = ""
+        while not code:                       # an edit that changes nothing is not a change
+            before = make_page(rng)
+            code = added_code(before, maker(rng, before))
         rows.append({
-            "added_code": added_code(before, maker(rng, before)),
+            "added_code": code,
             "has_ticket": int(rng.random() < (0.03 if is_tampered else ticket_rate)),
             "is_tampered": is_tampered,
             "kind": maker.__name__,
