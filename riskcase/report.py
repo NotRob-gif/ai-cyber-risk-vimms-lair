@@ -23,6 +23,7 @@ LABEL = (
     "This is not an audit, and nobody at Vimm's Lair has reviewed it."
 )
 AUTHOR = "Jacob Borton"
+CREDIT = "Made by Jacob Borton with assistance from Claude."
 
 
 # ---------------------------------------------------------------------------
@@ -64,7 +65,7 @@ def build_report(status=None):
     strict = tickets.loc[(0.995, "R3 is a high rule", "Rules")]
     page = pd.read_csv(settings.RESULTS / "page_summary.csv").query("training == 'Approved edits only'").set_index("detector")
 
-    b = [("title", TITLE), ("note", LABEL), ("p", f"Prepared by {AUTHOR}")]
+    b = [("title", TITLE), ("note", LABEL), ("p", CREDIT)]
 
     # 1 ----------------------------------------------------------------------
     b += [
@@ -462,16 +463,19 @@ def to_word(blocks):
 
 def main():
     from riskcase.ai_review import build_ai_review
+    from riskcase.summary import build_summary, to_page
 
     blocks = build_report()
     docs = settings.ROOT / "docs"
     (docs / "grc-assessment.md").write_text(to_markdown(blocks), encoding="utf-8", newline="\n")
     (docs / "ai-governance.md").write_text(to_markdown(build_ai_review()), encoding="utf-8", newline="\n")
+    (docs / "one-page-summary.md").write_text(to_markdown(build_summary()), encoding="utf-8", newline="\n")
     exports = settings.ROOT / "exports"
     exports.mkdir(exist_ok=True)
     (exports / "grc-assessment.html").write_text(to_html(blocks), encoding="utf-8", newline="\n")
     (exports / "grc-assessment.docx").write_bytes(to_word(blocks))
-    print("Wrote grc-assessment.md and ai-governance.md in docs/, and web and Word copies of the assessment in exports/")
+    (exports / "one-page-summary.html").write_text(to_page(), encoding="utf-8", newline="\n")
+    print("Wrote one-page-summary.md, grc-assessment.md, and ai-governance.md in docs/, and copies to print or send in exports/")
 
 
 if __name__ == "__main__":

@@ -7,6 +7,7 @@ import pytest
 
 from riskcase import report, risk
 from riskcase.ai_review import build_ai_review
+from riskcase.summary import build_summary, to_page
 
 
 @pytest.fixture(scope="module")
@@ -38,6 +39,12 @@ def test_the_saved_report_is_up_to_date(blocks):
 def test_the_saved_ai_review_is_up_to_date():
     saved = (report.settings.ROOT / "docs" / "ai-governance.md").read_text(encoding="utf-8")
     assert saved == report.to_markdown(build_ai_review()), "Run: python -m riskcase.report"
+
+
+def test_the_saved_one_page_summary_is_up_to_date():
+    saved = (report.settings.ROOT / "docs" / "one-page-summary.md").read_text(encoding="utf-8")
+    assert saved == report.to_markdown(build_summary()), "Run: python -m riskcase.report"
+    assert report.CREDIT in saved and report.CREDIT in to_page()
 
 
 def test_dashboard_progress_reaches_the_report():

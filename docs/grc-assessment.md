@@ -2,7 +2,7 @@
 
 > Independent educational case study based on public reports about Vimm's Lair, as of December 24, 2026. This is not an audit, and nobody at Vimm's Lair has reviewed it.
 
-Prepared by Jacob Borton
+Made by Jacob Borton with assistance from Claude.
 
 ## 1. Executive summary
 

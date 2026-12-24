@@ -6,6 +6,7 @@
 import streamlit as st
 
 from dashboard import views
+from riskcase.report import CREDIT
 
 st.set_page_config(page_title="Vimm's Lair cyber risk case study", page_icon=":material/shield:", layout="wide")
 
@@ -27,7 +28,6 @@ pages = {
 }
 page = st.navigation(pages)
 st.sidebar.caption(
-    "Independent educational case study by Jacob Borton. Not an audit of Vimm's Lair. "
-    "Monitoring data and progress are simulated."
+    f"Independent educational case study. Not an audit of Vimm's Lair. Monitoring data and progress are simulated.  \n{CREDIT}"
 )
 page.run()

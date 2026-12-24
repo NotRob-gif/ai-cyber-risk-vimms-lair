@@ -10,6 +10,7 @@ experiment  runs the whole experiment and saves the results
 risk        NIST SP 800-30 risk scoring for the risk register
 report      builds the exportable assessment report
 ai_review   builds the AI oversight review
+summary     builds the one-page summary
 pages       second test: fake web pages, page rules, and the page reader
 follow_up   runs the second test and saves the results
 figures     draws the charts for the documentation

@@ -23,16 +23,18 @@ It answers four questions:
 
 ## Read these first
 
-1. [What happened, and how it could have been prevented](docs/incident-investigation.md)
-2. [The risk assessment](docs/grc-assessment.md). The first page is the summary, and the rest is the backup for it
-3. [Can software catch this kind of attack?](docs/experiment-results.md)
-4. [The learning guide](docs/learning-guide.md), which explains every part in plain words
+1. [The one-page summary](docs/one-page-summary.md), also as a [PDF](docs/one-page-summary.pdf)
+2. [What happened, and how it could have been prevented](docs/incident-investigation.md)
+3. [The risk assessment](docs/grc-assessment.md)
+4. [Can software catch this kind of attack?](docs/experiment-results.md)
+5. [The learning guide](docs/learning-guide.md), which explains every part in plain words
 
 <details>
 <summary>All the write-ups</summary>
 
 | Page | What it covers |
 |---|---|
+| [One-page summary](docs/one-page-summary.md) | The whole project on one sheet of paper |
 | [Incident investigation](docs/incident-investigation.md) | Facts, timeline, how the attack worked, and what would have stopped it |
 | [Risk assessment](docs/grc-assessment.md) | 14 risks, 44 controls, and 22 fixes in order |
 | [Incident response plan](docs/incident-response-plan.md) | What to do next time, with a practice exercise |
@@ -106,7 +108,7 @@ Every random number comes from a fixed seed, so you should get the same results 
 
 - **Public sources only.** The owner has not said how the attacker got in, so the entry point rests on one company's analysis.
 - **The attack is recent.** Facts are as of December 24, 2026, and may change.
-- **The detection data is made up.** I wrote the site, the attacks, and the detectors. Real scores would be lower.
+- **The detection data is made up.** The site, the attacks, and the detectors all come from this project. Real scores would likely be lower.
 - **Risk ratings are judgment calls.** The [learning guide](docs/learning-guide.md#the-judgment-calls) lists the ones most open to debate.
 - **Nothing ran on AWS.** The scripts were only tested locally.
 
@@ -118,6 +120,4 @@ The facts about the attack come from [Censys](https://censys.com/blog/agentic-of
 
 **Be careful:** the links to Vimm's Lair go to its message board only. Do not download anything from the site until the owner says it is safe.
 
-## Made by
-
-Jacob Borton
+Made by Jacob Borton with assistance from Claude.

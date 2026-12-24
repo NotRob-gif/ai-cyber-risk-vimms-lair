@@ -32,7 +32,7 @@ Ranges are 95 percent intervals.
 
 ![Confusion matrices for the rules and the Isolation Forest](images/confusion-matrices.png)
 
-### One run can be luck, so I ran it 30 more times
+### One run can be luck, so the test ran 30 more times
 
 | Average of 30 runs | Rules | Isolation Forest | Either one |
 |---|---|---|---|
@@ -65,7 +65,7 @@ With 99.5 percent of changes ticketed, the strict rule caught **95%** of attack 
 
 ### When the site changes, the alarms get worse
 
-I ran the same rules and model on a busy holiday month with a hosting move.
+The same rules and model also ran on a busy holiday month with a hosting move.
 
 | | Ordinary month | Holiday month |
 |---|---|---|
@@ -123,7 +123,7 @@ The page reader beat the page rules in all 30 runs. Here is why:
 - **What it cannot do:** notice something that looks normal. The last row was missed every single time. The ticket check, which cannot read at all, caught 98 percent of them.
 - **What can break it:** its training data. When 10 tampered pages slipped into what it learned from, it caught 64 percent instead of 88 percent. It had learned that tampering was normal.
 
-Seven perfect rows are a warning sign, not a triumph. My fake pages are much tidier than real ones, so real results would be worse.
+Seven perfect rows are a warning sign, not a triumph. The fake pages are much tidier than real ones, so real results would likely be worse.
 
 ### The same-file rule
 
@@ -159,7 +159,7 @@ It does exactly what it was meant to do, and one small change by the attacker de
 
 ## Limits
 
-- **The data is made up.** I wrote the site, the attacks, and the detectors. That is the biggest weakness here, and only real data can fix it.
+- **The data is made up.** The site, the attacks, and the detectors all come from this project. That is the biggest weakness here, and only real data can fix it.
 - **Test 1 favors the rules and test 2 favors the model.** The rules were written with the attack in mind. Two tricks in test 2 were left out of the rules on purpose.
 - **The models were not tuned.** A better-tuned model might do better. Tuning after seeing the scores would have made the numbers mean less.
 - **Attackers adapt.** Only two scenarios involve one who tries to blend in, and both mostly worked.
