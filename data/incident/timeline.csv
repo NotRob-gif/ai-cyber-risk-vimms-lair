@@ -9,7 +9,7 @@ time_utc,precision,side,event,status,source_ids
 2026-12-21 22:30,minute,Owner,The owner posts that he removed the bad download code and turned off ROM uploads.,Confirmed,S02;S08
 2026-12-21 22:41,minute,Attacker,The attacker loses the download servers but still has database access.,Reported,S01
 2026-12-22 01:50,minute,Attacker,"A script is added to all 129,444 game pages.",Reported,S01;S06
-2026-12-22 02:08,minute,Attacker,"Ways back in are set up until 02:54: an admin account, two dormant accounts, a database login, restore triggers, and a watchdog.",Reported,S01
+2026-12-22 02:08,minute,Attacker,"Ways back in are set up until 02:54: an admin account (then swapped for two dormant accounts), a database login, and restore triggers. A watchdog keeps checking the site.",Reported,S01
 2026-12-22 03:07,minute,Attacker,"Malware is served again, now named after the requested game with a .zip ending.",Reported,S01;S06
 2026-12-22 06:15,minute,Owner,Downloads are turned off.,Reported,S04;S10
 2026-12-22 08:51,minute,Attacker,The attacker's watchdog reports repeated failures.,Reported,S01

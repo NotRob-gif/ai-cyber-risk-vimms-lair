@@ -77,7 +77,7 @@ Rules for updates:
 
 ### 4. Get the attacker out (first 72 hours)
 
-Look for every way back in. The Vimm's Lair attacker reportedly left five kinds. (RS.AN-03, RS.MI-02)
+Look for every way back in. The Vimm's Lair attacker reportedly set up several at once. (RS.AN-03, RS.MI-02)
 
 - [ ] Administrator accounts nobody can explain
 - [ ] Old accounts that woke up

@@ -53,7 +53,7 @@ Every fact carries a status:
 | Dec 21, 22:30 | The owner posts that he removed the bad download code and turned off ROM uploads. | Confirmed | S02, S08 |
 | Dec 21, 22:41 | The attacker loses the download servers but still has database access. | Reported | S01 |
 | Dec 22, 01:50 | A script is added to all 129,444 game pages. | Reported | S01, S06 |
-| Dec 22, 02:08 | Ways back in are set up until 02:54: an admin account, two dormant accounts, a database login, restore triggers, and a watchdog. | Reported | S01 |
+| Dec 22, 02:08 | Ways back in are set up until 02:54: an admin account (then swapped for two dormant accounts), a database login, and restore triggers. A watchdog keeps checking the site. | Reported | S01 |
 | Dec 22, 03:07 | Malware is served again, now named after the requested game with a .zip ending. | Reported | S01, S06 |
 | Dec 22, 06:15 | Downloads are turned off. | Reported | S04, S10 |
 | Dec 22, 08:51 | The attacker's watchdog reports repeated failures. | Reported | S01 |
