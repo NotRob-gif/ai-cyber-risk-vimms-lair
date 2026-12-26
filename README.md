@@ -120,4 +120,15 @@ The facts about the attack come from [Censys](https://censys.com/blog/agentic-of
 
 **Be careful:** the links to Vimm's Lair go to its message board only. Do not download anything from the site until the owner says it is safe.
 
+## Authorship and AI Disclosure
+Project author and analyst: Jacob Borton
+
+AI documentation assistance: Anthropic Claude
+
+I independently conducted the research, evaluated the available evidence, developed the risk analysis, made the analytical judgments, designed the experiments, reviewed the results, and directed the overall project.
+
+Claude was used to generate the project's written documentation, including reports, summaries, and supporting documents. I independently performed the research, cybersecurity analysis, risk assessments, experiment design, testing, evaluation of results, and overall project development. All analytical decisions and conclusions were my own.
+
+AI-generated documentation was reviewed and incorporated as part of my work. Claude should not be considered the author of the underlying research or independent analytical conclusions.
+
 **Author:** Jacob Borton | **AI tools:** Claude
