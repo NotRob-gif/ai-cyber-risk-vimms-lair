@@ -127,6 +127,6 @@ The facts about the attack come from [Censys](https://censys.com/blog/agentic-of
 
 I independently conducted the research, evaluated the available evidence, analyzed the results, and authored the project's documentation, reports, and summaries. I was responsible for the overall project direction, findings, and recommendations.
 
-Claude generated the project's code, gathered and organized supporting documents, and structured the GitHub repository. Claude also provided guidance on the risk assessment methodology, which I applied to complete the assessment and determine the individual risk ratings.
+Claude generated the project's code, gathered and organized supporting documents, and structured the GitHub repository. That code puts the one-page summary and the risk assessment together from my text and the project's data, so my wording appears inside it. Claude also provided guidance on the risk assessment methodology, which I applied to complete the assessment and determine the individual risk ratings.
 
 All analytical judgments, interpretations, and final conclusions were my own.
