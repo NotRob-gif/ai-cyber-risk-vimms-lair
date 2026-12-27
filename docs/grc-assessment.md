@@ -356,8 +356,8 @@ If there is no official place for updates, then visitors follow rumors or an imp
 - **Weakness:** Updates came from volunteers, and one account name was mistaken for the owner.
 - **Evidence:** Reported (F12, F21, F22)
 - **Inherent: Moderate.** Starts: High. Does harm: High. Impact: Moderate. Early posts gave different risk windows, and a moderator had to warn about an account that was not the owner.
-- **Residual: Low.** Starts: High. Does harm: Low. Impact: Low. Rumors will always start. An official page gives people somewhere to check.
-- **Response:** Mitigate. Owner: Platform owner
+- **Residual: Low.** Starts: High. Does harm: Low. Impact: Low. An official page gives people somewhere to check. Rumors will always start, so the Low risk that is left is accepted.
+- **Response:** Accept. Owner: Platform owner
 - **Actions:** A-05 Set up one official status page; A-19 Adopt the incident response plan and rehearse it
 - **Controls:** IR-4, IR-6, IR-8. CSF: RS.CO-02, RS.CO-03, RC.CO-04
 - **Warning sign to track:** Hours from the first confirmed alert to the first official notice
