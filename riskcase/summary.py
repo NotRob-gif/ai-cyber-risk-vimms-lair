@@ -14,6 +14,8 @@ from riskcase.evaluate import percent
 
 TITLE = "The Vimm's Lair attack: cyber risk on one page"
 NOTE = "Educational case study from public sources, as of December 24, 2026. This is not an audit of Vimm's Lair."
+SHEET_NOTE = "Educational case study from public sources, as of December 24, 2026. Not an audit of Vimm's Lair."  # leaves room for the byline
+BYLINE = "By Jacob Borton."
 
 
 def content():
@@ -114,7 +116,7 @@ def to_page():
     rows = "".join("<tr>" + "".join(f"<td>{html.escape(cell)}</td>" for cell in row) + "</tr>" for row in c["scores"].to_numpy())
     return f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>{html.escape(TITLE)}</title><style>{CSS}</style></head><body>
-<h1>{html.escape(TITLE)}</h1><p class="note">{html.escape(NOTE)}</p>
+<h1>{html.escape(TITLE)}</h1><p class="note"><strong>{BYLINE}</strong> {html.escape(SHEET_NOTE)}</p>
 <p class="bottom">{rich(c["bottom"])}</p>
 <div class="columns">
 <section><h2>What happened</h2>{items("ul", c["happened"])}</section>
